@@ -1,0 +1,14 @@
+{
+ "id": "10",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.025056000000000002,
+ "tokens_salida": 1600,
+ "fin": "end_turn",
+ "respuesta": "Lo que más pesa es la **permanencia de 24 meses**, el **precio que sube dos veces al año** y el **aviso de 60 días** para darte de baja.\n\n### 1. Permanencia y salida anticipada (cláusula 6)\n\n> «El plazo mínimo es de 24 meses.»\n\nTe atas por dos años. Con el precio inicial son al menos $30.960 en abonos, sin contar los reajustes.\n\n> «La cancelación previa obliga a pagar tres abonos y el retiro de los equipos, de $2.400.»\n\nIrte antes te costaría, al precio inicial, $3.870 + $2.400 = **$6.270**, y más si el abono ya subió. No aparece ninguna excepción, por ejemplo por mudanza o mal servicio.\n\n### 2. Subidas de precio (cláusula 3)\n\n> «El abono es de $1.290 por mes. El abono se reajusta cada enero y cada julio según la inflación más tres puntos.»\n\nSube por encima de la inflación. No dice qué índice se usa, qué periodo se mide ni si los tres puntos se suman completos en cada reajuste. Si firmas ahora, a fines de diciembre, pregunta si el primer aumento te toca ya en enero.\n\n### 3. Baja después de los 24 meses (cláusulas 7)\n\n> «Cumplido el plazo mínimo, el servicio sigue mes a mes.»\n\nNo termina solo: sigues pagando hasta que lo des de baja.\n\n> «Para darlo de baja, el Cliente avisará con 60 días de anticipación.»\n\nEso supone unos dos abonos más desde que avisas. Para no pasarte de los 24 meses, convendría avisar hacia el mes 22, y confirmar por escrito que se puede avisar antes de cumplir el plazo.\n\n### 4. Falsas alarmas (cláusula 4)\n\n> «Las visitas técnicas por falsas alarmas se cobran a $900 cada una a partir de la segunda en el mismo año.»\n\nNo define qué es una falsa alarma (¿también si la causa es un fallo del equipo?) ni si es año calendario o año de contrato.\n\n> «Los equipos siguen siendo de la Empresa.»\n\nAunque pagues los dos años, los equipos no quedan para ti. El contrato no aclara si al terminar normalmente también te cobran el retiro, ni qué pasa si se dañan.\n\n### Qué pediría antes de firmar\n- Sin permanencia, o una más corta, y poder salir sin costo si sube el precio.\n- Reajuste solo por inflación, una vez al año, con el índice indicado.\n- Aviso de baja de 30 días.\n- No pagar visitas causadas por fallas del equipo.\n- Por escrito: cuánto cuestan la instalación y el retiro al final.\n\nTen en cuenta también que la cláusula 2 ofrece monitoreo y aviso a tus contactos, **no el envío de un guardia**. Si esperas que alguien acuda, pide que quede escrito."
+}

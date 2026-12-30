@@ -1,0 +1,12 @@
+{
+  "name": "specter-letra-chica",
+  "description": "Skill para revisar contratos cotidianos en español.",
+  "owner": { "name": "Specter Control" },
+  "plugins": [
+    {
+      "name": "specter-letra-chica",
+      "source": "./",
+      "description": "Encuentra lo que te cuesta dinero o te ata en contratos cotidianos, con cita literal y ubicación."
+    }
+  ]
+}

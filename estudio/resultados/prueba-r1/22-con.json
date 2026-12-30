@@ -1,0 +1,14 @@
+{
+ "id": "22",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0271365,
+ "tokens_salida": 1770,
+ "fin": "end_turn",
+ "respuesta": "Lo más importante: el descuento del teléfono **te ata 24 meses** al plan, y salir o bajar de plan antes puede costarte hasta $240.000. Además, hay dos cobros que se activan solos: datos en el extranjero y GB adicionales.\n\n### Permanencia y penalización por salir o bajar de plan\n> «El teléfono se entrega con un descuento de $240.000 sobre su precio de lista, sujeto a las condiciones del Anexo A.» (cláusula QUINTA)\n\n> «El descuento del equipo supone conservar el plan contratado, o uno superior, durante 24 meses.» (Anexo A)\n\n> «Si el plan termina o baja de categoría antes, el Cliente restituye el descuento a razón de $10.000 por cada mes faltante.» (Anexo A)\n\n**Qué significa:** la cláusula DÉCIMA te permite terminar el plan cuando quieras, pero el Anexo A le pone un costo. Si sales o bajas de plan al mes 6, faltan 18 meses y pagarías $180.000; al mes 12, $120.000.\n\n**Pregunta:** ¿cuánto pagaría si salgo en el mes 6 o 12, y cómo se cuenta un mes incompleto? ¿Se cobra también si termino porque el servicio falla? ¿Cuánto cuesta el teléfono sin atarme?\n\n### Cobro extra: datos en el extranjero\n> «El uso de datos fuera del país se activa al cruzar la frontera y cuesta $8.990 por día.» (cláusula SÉPTIMA)\n\n**Qué significa:** se activa solo al salir del país; 10 días serían $89.900. La frase no aclara si se cobra cada día que estás fuera o solo los días en que usas datos.\n\n**Pregunta:** ¿me cobran el día si no uso datos? ¿Puedo dejar este servicio desactivado desde el principio?\n\n### Cobro extra: GB adicionales\n> «Consumidos los datos incluidos, cada GB adicional se cobra a $1.500 en forma automática.» (cláusula TERCERA)\n\n**Qué significa:** al pasar los 80 GB se sigue cobrando sin pedirte permiso; 10 GB extra serían $15.000. No encontré un tope en el texto.\n\n**Pregunta:** ¿puedo bloquear el consumo extra o fijar un límite? ¿Me avisan antes de llegar a los 80 GB?\n\n**Falta una parte:** la cláusula SEGUNDA menciona una portada con el modelo del teléfono, y no viene en el texto. Pídela antes de firmar.\n\n**No lo encontré en el texto:** renovación automática, plazo y forma de aviso para terminar, aumento de precio, depósito y devolución, y cambios unilaterales.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo de tu país."
+}

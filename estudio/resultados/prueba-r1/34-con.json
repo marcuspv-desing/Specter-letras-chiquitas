@@ -1,0 +1,14 @@
+{
+ "id": "34",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.021066500000000002,
+ "tokens_salida": 1271,
+ "fin": "end_turn",
+ "respuesta": "No encontré en este contrato nada que lo renueve solo, lo obligue a quedarse o le cobre por salir: se pagan $18.000 una sola vez por tres meses y puede renunciar cuando quiera. Lo que sí conviene tener presente es **qué cubre el seguro**:\n\n> «Robo y daño total de la bicicleta descripta en la portada, por su valor de compra y sin franquicia.» (cláusula 1, Cobertura)\n\nEl texto cubre robo y daño total, y no menciona los daños parciales, así que una reparación podría tener que pagarla usted. Tampoco define «daño total», y la portada no está en lo que me envió.\n\n**Antes de firmar, pregunte:**\n- ¿Están cubiertos los daños que se pueden reparar?\n- ¿Cuándo se considera que el daño es total?\n- ¿Hay condiciones o exclusiones en otro documento, por ejemplo sobre cómo debe estar asegurada con candado la bicicleta?\n- ¿Qué «documentos completos» piden para pagar (cláusula 6)?\n- ¿Puedo ver la portada, con la bicicleta y su valor de compra bien anotados?\n\n**No lo encontré en el texto:** permanencia, penalización por salir, plazo de aviso para renunciar, aumento de precio, cobros extra, depósito ni cambios unilaterales. Sobre la renovación, el contrato dice que no se renueva.\n\nEsto no es asesoría legal; si tiene dudas, consulte a un abogado o a la autoridad de consumo."
+}

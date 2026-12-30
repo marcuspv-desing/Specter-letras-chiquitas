@@ -1,0 +1,14 @@
+{
+ "id": "05",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.020846,
+ "tokens_salida": 1219,
+ "fin": "end_turn",
+ "respuesta": "**En lo que me pegaste no veo trampas.** No hay renovación automática, multa por irte, permanencia mínima, matrícula ni cargos de mantención. Lo único que te obliga a pagar es el mes que contrates.\n\n**Lo que te cuesta dinero**\n\nPagas $28.900 por adelantado, con IVA incluido (cláusula 3):\n\n> «El plan cuesta $28.900 al mes, IVA incluido, y se paga por adelantado.»\n\n**Lo que conviene tener claro (juega a tu favor)**\n\nNo quedas atado a un segundo mes (cláusula 4):\n\n> «Para seguir, el Cliente debe pagar expresamente un nuevo mes; no hay cobros automáticos.»\n\nPuedes irte cuando quieras y te devuelven lo no usado (cláusula 5):\n\n> «El Cliente puede retirarse en cualquier momento, sin aviso previo y sin multa.»\n\n> «La Empresa devuelve la parte no usada del mes en curso dentro de cinco días.»\n\nEl contrato no dice cómo se calcula la \"parte no usada\". Pide que te confirmen por escrito si es proporcional a los días que quedan. El plazo es de cinco días corridos, según la cláusula 1.\n\n**Detalles que preguntaría**\n\nEl precio fijo solo está asegurado mientras dure el plan, que es de un mes. Si pagas otro, podrían cobrarte un valor distinto (cláusula 3):\n\n> «El valor pactado se mantiene mientras el plan siga vigente.»\n\nLas clases dirigidas tienen un tope. Pregunta si las adicionales se pueden tomar y cuánto cuestan (cláusula 2):\n\n> «El plan da acceso a todas las salas y a dos clases dirigidas por semana.»\n\nSolo la primera evaluación es gratis. Pregunta el precio de las siguientes, si te interesan (cláusula 2):\n\n> «La primera evaluación física es gratuita.»\n\n**Antes de firmar**\n\nEl contrato menciona anexos, que no están en el texto que me enviaste (cláusula 11):\n\n> «El Cliente recibe una copia completa del contrato y de sus anexos al firmar, en papel o en formato digital, según prefiera.»\n\nPide leerlos antes de firmar, junto con la portada que menciona la cláusula 9, porque ahí podría haber condiciones que no he podido revisar. Si no traen cobros ni obligaciones nuevas, por lo que se ve aquí el riesgo es bajo: como mucho, el mes pagado, y puedes pedir la devolución de lo que no uses."
+}

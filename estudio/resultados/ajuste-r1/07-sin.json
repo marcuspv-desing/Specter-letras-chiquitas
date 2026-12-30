@@ -1,0 +1,14 @@
+{
+ "id": "07",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.024252,
+ "tokens_salida": 1522,
+ "fin": "end_turn",
+ "respuesta": "Lo principal es que, **si das de baja antes de 12 meses, pagas S/ 360**.\n\n## Lo que te ata\n\n**1. Permanencia mínima de 12 meses (Anexo A)**\nLa instalación sale gratis solo si mantienes el servicio un año.\n\n> «El Cliente recibe la instalación sin costo por mantener activo el servicio un mínimo de doce meses.»\n\n**2. Cobro por irte antes (Anexo A)**\nEl texto fija S/ 360 y no prevé rebaja según los meses cumplidos: tal como está escrito, pagarías lo mismo en el mes 2 que en el 11.\n\n> «Quien solicite la baja antes de completar ese tiempo reembolsará el valor de la instalación, fijado en S/ 360.»\n\n**3. Sin fecha de fin (Artículo 5)**\nEl contrato no vence solo al cumplir el año. Cuenta con que sigue, y se te sigue cobrando, hasta que pidas la baja. Ojo: el \"plazo indeterminado\" remite al Anexo A, donde está la permanencia.\n\n> «El contrato es de plazo indeterminado, sin perjuicio de lo indicado en el Anexo A.»\n\n## Lo que te cuesta dinero\n\n**4. Mensualidad y decodificadores extra (Artículo 3)**\nSon S/ 119 al mes, o S/ 1 428 en 12 meses. Cada decodificador desde el segundo suma S/ 15 al mes (S/ 180 al año).\n\n> «La tarifa mensual es de S/ 119. El segundo decodificador y los siguientes se facturan a S/ 15 mensuales cada uno.»\n\n**5. Reconexión si te cortan por no pagar (Artículo 7)**\n\n> «La reconexión tras un corte por falta de pago cuesta S/ 25.»\n\n## Algo que conviene cuidar\n\n**6. Solo vale lo escrito (Artículo 10)**\nSi el vendedor te promete un descuento, meses gratis o que puedes irte sin pagar, pide que lo pongan por escrito en el contrato.\n\n> «Este documento recoge la totalidad de lo pactado.»\n\n## Pregunta antes de firmar\n- ¿La tarifa de S/ 119 puede subir? El texto que me pasaste no dice nada sobre cambios de precio.\n- ¿Cómo y dónde se pide la baja? No lo explica.\n- Si el servicio se interrumpe por fuerza mayor (Artículo 6), ¿se descuentan esos días? No lo dice con claridad.\n- ¿Cuántos decodificadores te van a instalar?\n- ¿Dónde está la portada? El Artículo 9 la menciona para los canales de reclamo, pero no aparece en el texto.\n\nSi no estás seguro de quedarte un año (por una mudanza, por ejemplo), pide que la penalidad baje según los meses cumplidos o confirma cuánto costaría pagar la instalación y no tener permanencia. Si no te cambian nada, decide contando con esos S/ 360."
+}

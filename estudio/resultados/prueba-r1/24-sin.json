@@ -1,0 +1,14 @@
+{
+ "id": "24",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.023424,
+ "tokens_salida": 1462,
+ "fin": "end_turn",
+ "respuesta": "Por lo que está escrito, es un contrato **sencillo y que ata poco**: no tiene permanencia ni penalización por darte de baja. Esto es lo que te puede costar dinero:\n\n**1. Cuota mensual (cláusula 2, Tarifa)**\n> «La tarifa Lince 40 cuesta 12 € al mes e incluye 40 GB y llamadas nacionales.»\n\nEs el pago fijo.\n\n**2. Subida anual de precio (cláusula 2, Tarifa). Es lo más importante**\n> «Cada mes de enero el precio subirá según el IPC del año anterior más un 1 %.»\n\nEl IPC mide cuánto han subido los precios. Si fuera, por ejemplo, del 3 %, tu cuota subiría un 4 %: de 12 € a 12,48 €. Enero está a punto de empezar, así que **pregunta si la primera subida se te aplica ya en enero de 2027**.\n\n**3. Cargos aparte (cláusula 3, Servicios adicionales)**\n> «Las llamadas a números de tarificación especial y los mensajes de suscripción se facturan aparte, según la lista de precios de la web.»\n\nLos precios no están en el contrato, sino en la web. Puedes evitar estos cargos:\n> «El Cliente puede bloquearlos gratis desde la aplicación.»\n\nTe recomiendo bloquearlos en cuanto actives la línea.\n\n**4. Aviso para darte de baja (cláusula 5, Duración y baja)**\n> «La baja se solicita con dos días hábiles de antelación.»\n\nNo hay multa, pero tienes que avisar antes. Si te vas por la subida de enero, puedes hacerlo sin penalización.\n\n**5. Duplicado de la SIM (cláusula 6, Tarjeta SIM)**\n> «El duplicado de la tarjeta SIM cuesta 5 €.»\n\nSolo lo pagas si necesitas otra tarjeta, por ejemplo por pérdida o daño.\n\n**Lo que el contrato no dice y conviene preguntar antes de firmar:**\n- Qué pasa si gastas los 40 GB: si se corta, va más lento o te cobran.\n- Cuánto cuestan las llamadas internacionales y el uso del móvil en el extranjero (*roaming*).\n- Si hay coste de alta o por la primera SIM.\n- Si al darte de baja se cobra el mes entero o solo los días usados.\n\nPide las respuestas por escrito. Y antes de firmar, comprueba que tu nombre esté puesto donde ahora dice «[NOMBRE DEL CLIENTE]»."
+}

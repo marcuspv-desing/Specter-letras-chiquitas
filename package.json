@@ -1,0 +1,16 @@
+{
+  "name": "specter-letra-chica",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Skill de Claude que encuentra lo que te cuesta dinero o te ata en contratos cotidianos, con cita literal. Por Specter Control.",
+  "type": "module",
+  "bin": { "specter-letra-chica": "bin/specter-letra-chica.js" },
+  "files": ["bin", "src", "skills", ".claude-plugin"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "datos": "node datos/construir.js",
+    "estudio": "node estudio/analizar.js prueba-r1"
+  },
+  "license": "MIT"
+}

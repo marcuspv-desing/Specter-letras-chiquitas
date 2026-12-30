@@ -1,0 +1,14 @@
+{
+ "id": "01",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.02348,
+ "tokens_salida": 1470,
+ "fin": "end_turn",
+ "respuesta": "Lo que te cuesta dinero o te ata está en las cláusulas **3, 4 y 7**.\n\n**1. Cuota mensual obligatoria (cláusula 3)**\n\n> «La cuota mensual es de $649 pesos, que se paga por adelantado dentro de los primeros cinco días de cada mes.»\n\nSon **$7,788 en doce meses**. Por la cláusula 1, los cinco días son naturales, así que cuentan fines de semana y, salvo que se indique otra cosa, festivos.\n\n**2. Recargo por pagar tarde (cláusula 3)**\n\n> «El pago posterior al día cinco genera un recargo de $90 pesos.»\n\nSi pagas el día 6 o después, ese mes serían $739.\n\n**3. Un año forzoso (cláusula 4)**\n\n> «El contrato tiene un plazo forzoso de doce meses contados desde la firma.»\n\nTe comprometes por un año, aunque dejes de ir.\n\n**4. Renovación automática (cláusula 4)**\n\n> «Concluido el plazo, se prorrogará por otro periodo igual y en las mismas condiciones, salvo que el Cliente entregue en recepción una carta de baja con al menos 30 días de anticipación al vencimiento.»\n\n**Es lo que más fácil se pasa por alto.** Si no entregas la carta a tiempo, quedas atado otros doce meses. Si firmas, anota desde ese día la fecha límite (yo la entregaría hacia el mes 10) y pide una copia sellada y fechada.\n\n**5. Penalización por salirte antes (cláusula 7)**\n\n> «Si el Cliente termina el contrato antes del plazo, pagará el 50 % de las cuotas que falten por vencer.»\n\nPor ejemplo, si te sales cuando faltan 9 cuotas, pagarías **$2,920.50**. Como la renovación es «en las mismas condiciones», entiendo que también aplicaría en el segundo año. No veo excepciones por enfermedad, lesión o mudanza.\n\n**Qué pediría antes de firmar**\n- Quitar la renovación automática, o que después del año sea mes a mes.\n- Poder cancelar sin penalización por lesión, enfermedad o cambio de domicilio.\n- Poder cancelar sin penalización si cambian los horarios o el servicio. La cláusula 2 remite al «horario publicado en recepción» y no dice qué pasa si lo modifican.\n- Que cualquier cambio acordado quede **por escrito en el contrato**, no solo de palabra.\n\nLas demás cláusulas no te imponen pagos ni plazos. La 10 te conserva el derecho de acudir a la autoridad de consumo o a los tribunales de tu domicilio. Si estás en México, puedes consultar a Profeco antes de firmar.\n\nLa cláusula 11 menciona **anexos**: pide verlos antes de firmar, porque no vienen en el texto que me pasaste y podrían incluir otros cobros."
+}

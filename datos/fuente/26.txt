@@ -1,0 +1,17 @@
+=== 26 | renta | Colombia | prueba | num | 
+CONTRATO DE ARRENDAMIENTO DE APARTAMENTO. [NOMBRE DE LA PARTE ARRENDADORA] y [NOMBRE DE LA PARTE ARRENDATARIA].
+@inmueble
+## canon Canon
+[[ok|El canon es de $1.450.000 mensuales, pagadero por anticipado los cinco primeros días.]] [[aum|Cada doce meses aumentará en el porcentaje máximo que permita la ley.]]
+## termino Término
+[[ok|El término es de doce meses.]] [[ren|Se prorrogará en iguales condiciones y por el mismo término]] [[avi|si ninguna parte avisa lo contrario con tres meses de antelación.]]
+@reparaciones
+## incumplimiento Cláusula penal
+[[pen|El incumplimiento de cualquiera de las obligaciones, incluida la entrega antes del término, obliga a la parte arrendataria a pagar una suma equivalente a tres cánones.]]
+## administracion Administración
+[[cobro|La cuota de administración, hoy de $210.000, la paga la parte arrendataria junto con el canon.]]
+@avisos
+@mayor
+@integridad
+@ley
+@copias

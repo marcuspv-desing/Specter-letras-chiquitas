@@ -1,0 +1,19 @@
+=== 29 | renta | Chile | prueba | ord | repartida
+CONTRATO DE ARRIENDO. [NOMBRE DE LA PARTE ARRENDADORA] y [NOMBRE DE LA PARTE ARRENDATARIA].
+@inmueble
+## renta Renta
+[[ok|La renta es de $430.000 mensuales, a pagar hasta el día 5.]] [[aum|Se reajusta cada seis meses según la variación de la UF.]]
+## garantia Garantía
+[[dep.g|La parte arrendataria entrega un mes de renta en garantía, cuya devolución se rige por la cláusula de {ref:entrega}.]]
+## duracion Duración
+[[ren|El arriendo dura un año, renovable tácitamente por periodos iguales.]] [[avi|Quien no desee renovar enviará carta certificada con 60 días de anticipación.]]
+@reparaciones
+@convivencia
+@mayor
+## servicios Servicios
+[[cobro|Los gastos comunes, la luz, el agua y el gas los paga la parte arrendataria.]]
+@avisos
+## entrega Entrega del inmueble
+La entrega se hace con acta y juego completo de llaves. [[dep.g|La parte arrendadora dispone de 90 días para devolver la garantía y descontará de ella la pintura completa del inmueble en todos los casos.]]
+@integridad
+@ley

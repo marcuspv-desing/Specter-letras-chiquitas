@@ -1,0 +1,14 @@
+{
+ "id": "19",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.023332,
+ "tokens_salida": 1476,
+ "fin": "end_turn",
+ "respuesta": "Lo más delicado es el **plazo de 18 meses (cláusula 5)** combinado con que **la Empresa puede cambiar el servicio (cláusula 9)**.\n\n## Lo que te ata\n\n**Cláusula 5: te comprometes 18 meses**\n> «El plazo forzoso es de 18 meses.»\n\nA $489 al mes, son **$8,802** en total.\n\n**Cláusula 5: pagas si cancelas antes**\n> «La cancelación anticipada se penaliza con el 20 % de las mensualidades restantes.»\n\nPor ejemplo, si cancelas al terminar el mes 6, quedan 12 meses y pagarías **$1,173.60**.\n\n**Cláusula 9: pueden cambiar lo que contrataste**\n> «La Empresa podrá modificar la velocidad y las políticas de uso con un aviso en su sitio web.»\n\nPodrían bajarte los 200 megas y bastaría con publicarlo en su página. La cláusula no pone límites ni dice que puedas cancelar sin penalización si eso pasa.\n\n## Lo que te cuesta dinero\n\n**Cláusula 3: mensualidad**\n> «La tarifa es de $489 pesos al mes con pago el día 10.»\n\n**Cláusula 3: pago tarde**\n> «El pago tardío genera un cargo de $75 pesos.»\n\n**Cláusula 3: factura en papel**\n> «La entrega de factura impresa cuesta $20 pesos por mes.»\n\nSon $360 en 18 meses. Si no la necesitas, no la pidas y revisa que no venga activada.\n\n**Cláusula 6: depósito por el módem**\n> «El Cliente deja $500 pesos en garantía por el módem, que se devuelven a los 30 días de entregarlo sin daños.»\n\nAl devolverlo, pide un comprobante y toma fotos. El texto no dice si el desgaste normal cuenta como daño.\n\n## Qué pediría antes de firmar, por escrito\n1. Que en la cláusula 9 te avisen directamente y con anticipación, y que puedas **cancelar sin penalización** si el cambio te perjudica.\n2. Que puedas cancelar sin penalización si el servicio falla de forma repetida o no llega a tu domicilio.\n3. Que confirmen si los $489 **incluyen IVA**, si la instalación cuesta algo y si el precio se mantiene los 18 meses. No vi nada de eso en el texto.\n4. Que aclaren si en la cláusula 7 (hechos inevitables) también se deja de cobrar mientras no haya servicio.\n\nLa cláusula 4 (reparaciones sin cargo) y la 11 (puedes acudir a la autoridad de consumo o a los tribunales de tu domicilio) te favorecen. Si estás en México, la autoridad de consumo es la PROFECO."
+}

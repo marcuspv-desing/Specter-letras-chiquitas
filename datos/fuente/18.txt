@@ -1,0 +1,17 @@
+=== 18 | gimnasio | Guatemala | prueba | ord | 
+CONTRATO DE ENTRENAMIENTO PERSONAL. Entrenadores Quetzal de Hierro (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+Paquete de 24 sesiones de una hora con entrenador asignado, en horario acordado cada semana.
+## precio Precio
+[[ok|El paquete cuesta Q 3,600, en dos pagos iguales.]]
+## sesiones Sesiones
+[[cobro|La sesión que se cancele con menos de 12 horas de anticipación se descuenta del paquete como si se hubiera tomado.]] [[pen|Las sesiones no usadas en 90 días se pierden sin derecho a devolución.]]
+@seguridad
+## entrenador Cambio de entrenador
+[[cam|La Empresa puede sustituir al entrenador o trasladar las sesiones a otra sede cuando lo estime conveniente.]]
+@datos
+@mayor
+@quejas
+@ley
+@copias

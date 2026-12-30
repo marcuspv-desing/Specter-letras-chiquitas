@@ -1,0 +1,14 @@
+{
+ "id": "22",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.023232000000000003,
+ "tokens_salida": 1378,
+ "fin": "end_turn",
+ "respuesta": "Lo que más pesa es que **puedes cancelar el plan cuando quieras, pero si lo haces antes de 24 meses tienes que devolver parte del descuento del teléfono.**\n\n## 1. Permanencia de 24 meses por el teléfono\n\n**Cláusula Quinta** (remite al anexo):\n> «El teléfono se entrega con un descuento de $240.000 sobre su precio de lista, sujeto a las condiciones del Anexo A.»\n\n**Anexo A:**\n> «El descuento del equipo supone conservar el plan contratado, o uno superior, durante 24 meses.»\n\n**Anexo A:**\n> «Si el plan termina o baja de categoría antes, el Cliente restituye el descuento a razón de $10.000 por cada mes faltante.»\n\nPor ejemplo, si te vas en el mes 6 pagas $180.000, y si te vas en el mes 12, $120.000. Ojo: **pasarte a un plan más barato** también activa el cobro.\n\n**Cláusula Décima**, que leída sola parece decir que sales gratis:\n> «El Cliente puede terminar el plan móvil cuando lo desee.»\n\n## 2. El pago mensual\n\n**Cláusula Tercera:**\n> «El plan cuesta $19.990 al mes.»\n\nSi lo mantienes los 24 meses a ese precio, son $479.760, sin contar extras ni lo que se cobre por el teléfono.\n\n## 3. Cobro automático si te pasas de los datos\n\n**Cláusula Tercera:**\n> «Consumidos los datos incluidos, cada GB adicional se cobra a $1.500 en forma automática.»\n\nLos datos incluidos son 80 GB. Si gastas 10 GB más, son $15.000 extra.\n\n## 4. Uso en el extranjero\n\n**Cláusula Séptima:**\n> «El uso de datos fuera del país se activa al cruzar la frontera y cuesta $8.990 por día.»\n\nSe activa solo: una semana fuera serían $62.930. Si viajas o vives cerca de una frontera, desactiva la itinerancia de datos en el teléfono.\n\n## Qué preguntar antes de firmar\n- ¿Cuánto pago por el teléfono, además del descuento? El contrato no lo dice.\n- ¿Qué modelo es y cuál es su precio de lista? El modelo está en una portada que no venía en el texto.\n- ¿El precio de $19.990 puede subir durante los 24 meses? No vi nada que lo fije ni que regule alzas.\n- ¿Se puede bloquear el cobro por GB adicional y la itinerancia? Pide la respuesta por escrito.\n\nEn el resto del texto no vi otros cobros ni amarres. Esto se basa solo en lo que pegaste, así que pide cualquier anexo o portada que falte antes de firmar."
+}

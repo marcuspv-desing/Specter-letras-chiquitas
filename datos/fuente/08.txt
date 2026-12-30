@@ -1,0 +1,18 @@
+=== 08 | renta | México | ajuste | ord | 
+CONTRATO DE ARRENDAMIENTO DE CASA HABITACIÓN. [NOMBRE DE LA PARTE ARRENDADORA] y [NOMBRE DE LA PARTE ARRENDATARIA].
+@inmueble
+## renta Renta
+[[ok|La renta mensual es de $9,800 pesos y se paga los primeros cinco días del mes.]] [[cobro|Por cada día de atraso se cobrará una pena de $150 pesos.]]
+## plazo Vigencia
+[[perm|El arrendamiento es por un año forzoso para ambas partes.]] [[ok|Al terminar, la parte arrendataria entregará el inmueble, salvo que se firme un contrato nuevo.]]
+## deposito Depósito
+[[dep|La parte arrendataria entrega dos meses de renta como depósito, que no podrá aplicarse al pago de rentas y se devolverá 45 días después de la entrega, sin intereses.]]
+@reparaciones
+## salida Entrega anticipada
+[[pen|Si la parte arrendataria desocupa antes de cumplir el año, perderá el depósito completo y pagará además un mes de renta.]]
+## visitas Visitas
+La parte arrendadora podrá visitar el inmueble previo acuerdo de día y hora con la parte arrendataria.
+@avisos
+@mayor
+@ley
+@copias

@@ -1,0 +1,14 @@
+{
+ "id": "20",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0312625,
+ "tokens_salida": 2169,
+ "fin": "end_turn",
+ "respuesta": "Lo más importante: a los 90 días el abono pasa de $21.500 a $34.000 sin que te avisen, y si te desconectas durante el primer año te cobran parte de los $60.000 del alta.\n\n### Aumento de precio\n> «Las bonificaciones otorgadas al momento del alta son de carácter transitorio y su cese, que operará a los noventa días, no requerirá comunicación; el abono sin bonificar es de $34.000.» (Artículo 3)\n\n**Qué significa:** el precio de $21.500 es una promoción. Después pagarías $12.500 más cada mes. Si los 90 días equivalen a tres meses de abono y no hay otros cambios, el primer año sumaría $370.500 (3 × $21.500 + 9 × $34.000).\n\n**Pregunta:** ¿En qué fecha o factura empiezo a pagar $34.000? ¿Ese precio puede volver a subir?\n\n### Penalización por salir antes de los 12 meses\n> «el Cliente reconoce que el costo de alta, valuado en $60.000, se amortiza a lo largo de los primeros doce meses, por lo que la desconexión en ese lapso tornará exigible la porción no amortizada.» (Artículo 5)\n\n**Qué significa:** los $60.000 del alta se van descontando durante un año, y si te desconectas antes, pagas lo que falte. Si se descontara en partes iguales serían $5.000 por mes (al salir en el mes 3 deberías $45.000), pero el contrato no dice cómo se calcula. Esto pesa cuando sube el precio: si te quieres ir por los $34.000, todavía deberías parte del alta.\n\n**Pregunta:** ¿Cuánto debería si me desconecto en el mes 3, en el 6 y en el 11? ¿Pago algo del alta al empezar? ¿También se cobra si la desconexión es por fallas del servicio o decisión de la Empresa?\n\n### Cobro por no devolver el equipo\n> «El equipo no restituido dentro de los diez días de la baja se facturará a su valor de reposición, según lista vigente.» (Artículo 7)\n\n**Qué significa:** el equipo es prestado. Si no lo devuelves en 10 días desde la baja, te cobran uno de reemplazo al precio de una lista que no está en el texto que me pasaste.\n\n**Pregunta:** ¿Me pueden dar la lista con el valor actual? ¿Dónde y cómo se devuelve, lo retiran ustedes y me dan comprobante?\n\n### Antes de firmar\nEl contrato es por tiempo indeterminado (Artículo 5), y no encontré cómo se pide la baja. Pregunta: **¿por qué medio la pido, con cuánta anticipación y desde qué día dejan de cobrarme?** Pide la respuesta por escrito.\n\n### No lo encontré en el texto\n- Renovación automática con un nuevo plazo.\n- Plazo y forma de aviso para la baja.\n- Depósito y su devolución.\n- Recargos por atraso, envío u otros cobros extra fuera de los señalados.\n- Una cláusula que permita a la Empresa cambiar el servicio o las condiciones; el valor del equipo sí depende de la «lista vigente».\n\nEsto es una ayuda para leer el contrato, no asesoría legal."
+}

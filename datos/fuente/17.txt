@@ -1,0 +1,21 @@
+=== 17 | gimnasio | República Dominicana | prueba | num | repartida
+CONTRATO DE SOCIO. Gimnasio Manatí Veloz (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+El socio usa todas las áreas del local y recibe una toalla por visita. [[ok|Hay estacionamiento sin costo durante la primera hora.]]
+## cuota Cuota
+[[ok|La cuota es de RD$ 1,850 mensuales, por cargo a tarjeta.]]
+@seguridad
+## vigencia Vigencia
+[[ren.v|La vigencia es de un año y se extiende por periodos iguales, conforme a la cláusula de {ref:avisosbaja}.]]
+@convivencia
+## casilleros Casilleros
+[[cobro|El casillero fijo se alquila aparte, a RD$ 300 mensuales.]] La Empresa entrega el candado.
+@datos
+@mayor
+## avisosbaja Comunicaciones de baja
+[[ok|Las comunicaciones de baja se presentan en persona, con documento de identidad.]] [[avi.v|Solo surtirán efecto las recibidas entre 60 y 30 días antes del aniversario del contrato.]]
+@quejas
+## varios Disposiciones varias
+Los menores de 16 años entran acompañados. [[pen|El socio que cancele su tarjeta sin seguir el trámite de baja deberá la anualidad completa.]] El local cierra tres días festivos al año.
+@ley

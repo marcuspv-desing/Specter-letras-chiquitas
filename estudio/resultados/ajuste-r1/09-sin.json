@@ -1,0 +1,14 @@
+{
+ "id": "09",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.026212,
+ "tokens_salida": 1748,
+ "fin": "end_turn",
+ "respuesta": "Lo que más te ata son los **artículos 7 y 8 juntos**: el contrato se renueva solo y, una vez renovado, debes el año completo.\n\n## Lo que te ata\n\n**Artículo 7 (Duración): se renueva automáticamente**\n> «Se entenderá tácitamente reconducido por anualidades sucesivas en ausencia de oposición comunicada con un mes de anticipación a la conclusión del periodo en curso.»\n\nSi no avisas **al menos un mes antes** de que acabe el año, quedas contratado otro año. Apunta la fecha y avisa por escrito, guardando prueba.\n\n**Artículo 8 (Fraccionamiento): no puedes dejar de pagar a mitad de año**\n> «El pago mensual es una mera facilidad: la prima anual es indivisible, por lo que la baja a mitad de periodo hace exigibles las mensualidades pendientes hasta su término.»\n\nAunque parece una cuota mensual, te comprometes a pagar **107,88 € al año** (12 × 8,99 €). Si te das de baja en el tercer mes, sigues debiendo los meses que faltan.\n\n## Lo que te cuesta dinero\n\n**Artículo 2 (Prima): la cuota**\n> «La prima es de 8,99 € al mes.»\n\n**Artículo 10 (Revisión): te pueden cambiar el precio**\n> «La aseguradora podrá adecuar la prima en cada anualidad conforme a sus bases técnicas.»\n\nNo fija ningún tope ni explica cómo ni cuándo te avisan. Con la renovación automática, podrías encontrarte atado a un precio más alto. Si se aplica la ley española, la aseguradora debe avisarte de los cambios al menos dos meses antes de que termine el año (art. 22 de la Ley de Contrato de Seguro).\n\n**Artículo 4 (Franquicia): pagas en cada arreglo**\n> «En cada reparación la persona asegurada abona 49 €.»\n\nCon dos reparaciones en un año, pagarías en total **205,88 €** (107,88 € + 98 €), si el precio no cambia.\n\n## Lo que no te cubre (y podrías acabar pagando tú)\n\n**Artículo 1 (Objeto): cobertura limitada**\n> «Cubre la rotura accidental de pantalla y los daños por líquidos del teléfono descrito en la portada, con un máximo de dos reparaciones al año.»\n\n**Artículo 5 (Exclusiones)**\n> «No se cubren la pérdida, el hurto sin violencia ni los daños estéticos.»\n\nOjo: que se excluya el hurto *sin* violencia no significa que se cubra el robo *con* violencia. El artículo 1 solo incluye pantalla y líquidos.\n\n## Antes de firmar\n\n- **Compara:** pregunta cuánto cuesta arreglar la pantalla de tu móvil sin seguro.\n- **Pide por escrito** que puedas darte de baja cualquier mes sin pagar los restantes, y que te avisen antes de subir el precio, con derecho a cancelar.\n- **Revisa la portada**, que no está en el texto que me pasaste: comprueba el teléfono, las fechas y cómo comunicar la baja."
+}

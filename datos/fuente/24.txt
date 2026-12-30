@@ -1,0 +1,16 @@
+=== 24 | internet | España | prueba | num | 
+CONDICIONES DE TARIFA MÓVIL. Móviles Lince Pardo (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## tarifa Tarifa
+[[ok|La tarifa Lince 40 cuesta 12 € al mes]] e incluye 40 GB y llamadas nacionales. [[aum|Cada mes de enero el precio subirá según el IPC del año anterior más un 1 %.]]
+## extras Servicios adicionales
+[[cobro|Las llamadas a números de tarificación especial y los mensajes de suscripción se facturan aparte, según la lista de precios de la web.]] El Cliente puede bloquearlos gratis desde la aplicación.
+@soporte
+## duracion Duración y baja
+El contrato no tiene permanencia. [[avi|La baja se solicita con dos días hábiles de antelación.]] No conlleva penalización.
+## tarjeta Tarjeta SIM
+[[cobro|El duplicado de la tarjeta SIM cuesta 5 €.]]
+@mayor
+@datos
+@quejas
+@ley

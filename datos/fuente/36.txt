@@ -1,0 +1,16 @@
+=== 36 | seguro | Costa Rica | prueba | num | 
+SEGURO PARA MASCOTAS. Seguros Perezoso Feliz (la aseguradora) y [NOMBRE DE LA PERSONA ASEGURADA].
+## cobertura Cobertura
+[[ok|Consultas de urgencia, cirugías y medicamentos del animal descrito en la portada, hasta ₡900.000 al año.]]
+## prima Prima
+[[ok|La prima es de ₡9.500 al mes.]] [[aum|Al cumplir el animal ocho años, la prima se duplica.]]
+## reembolso Reembolso
+[[ok|La aseguradora reembolsa el 80 % de cada factura.]] [[cobro|Por cada solicitud de reembolso se descuentan ₡2.000 de trámite.]]
+@siniestro
+@pagoseg
+## plazo Plazo
+[[perm|La persona asegurada mantendrá el seguro al menos doce meses.]] [[pen|Si lo deja antes, devolverá los reembolsos recibidos.]]
+@datos
+@quejas
+@ley
+@copias

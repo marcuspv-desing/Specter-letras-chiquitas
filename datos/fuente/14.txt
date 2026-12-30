@@ -1,0 +1,21 @@
+=== 14 | gimnasio | Colombia | prueba | num | confusa
+CONTRATO DE AFILIACIÓN. Centro Físico Páramo Rojo (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+## objeto Objeto
+La afiliación comprende el uso de máquinas, zona húmeda y clases, conforme al cronograma mensual.
+## valor Valor
+[[ok|El valor del plan es de $1.080.000 por doce meses, que el Cliente difiere en cuotas de $90.000.]]
+@definiciones
+## naturaleza Naturaleza del plan
+[[pen|Dado que el descuento se otorga en atención a la totalidad del periodo, el retiro voluntario no extingue la obligación por las cuotas no causadas, que podrán exigirse en un solo contado.]]
+@seguridad
+## congelamiento Congelamiento
+[[ok|El Cliente puede suspender el plan una vez al año por un máximo de 30 días.]] [[cobro|Cada suspensión tiene un costo administrativo de $35.000.]]
+## continuidad Continuidad
+[[ren|A fin de evitar interrupciones, el medio de pago inscrito quedará habilitado para la causación de un nuevo plan equivalente una vez agotado el vigente.]]
+@convivencia
+@datos
+## sedes Sedes y horarios
+[[cam|La Empresa podrá cerrar, trasladar o fusionar sedes y ajustar horarios, sin que tales decisiones constituyan incumplimiento.]]
+@quejas
+@ley
+@copias

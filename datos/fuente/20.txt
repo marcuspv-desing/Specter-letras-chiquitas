@@ -1,0 +1,17 @@
+=== 20 | internet | Argentina | prueba | art | confusa
+SOLICITUD DE SERVICIO DE BANDA ANCHA. Cooperativa Yacaré Digital (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+Conexión de 100 megas de bajada y 20 de subida, con equipo provisto por la Empresa en calidad de préstamo.
+## abono Abono
+[[ok|El abono mensual asciende a $21.500.]] [[aum|Las bonificaciones otorgadas al momento del alta son de carácter transitorio y su cese, que operará a los noventa días, no requerirá comunicación; el abono sin bonificar es de $34.000.]]
+@soporte
+## vinculo Vínculo
+[[ok|El vínculo rige por tiempo indeterminado.]] [[pen|No obstante, el Cliente reconoce que el costo de alta, valuado en $60.000, se amortiza a lo largo de los primeros doce meses, por lo que la desconexión en ese lapso tornará exigible la porción no amortizada.]]
+@mayor
+## restitucion Restitución del equipo
+[[cobro|El equipo no restituido dentro de los diez días de la baja se facturará a su valor de reposición, según lista vigente.]]
+@datos
+@avisos
+@quejas
+@ley

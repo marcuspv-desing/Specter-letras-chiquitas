@@ -1,0 +1,17 @@
+=== 16 | gimnasio | Ecuador | prueba | num | limpio
+CONTRATO DE PASE FLEXIBLE. Estudio de Yoga Colibrí Pausado (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+El pase permite asistir a diez clases de yoga a elección del Cliente, con reserva por mensaje.
+## precio Precio
+[[ok|El pase cuesta USD 45, impuestos incluidos, y se paga una sola vez.]] No existen otros cargos.
+## uso Uso del pase
+El pase no caduca. Las clases que no se usen se devuelven en dinero, a su valor proporcional, cuando el Cliente lo pida.
+## fin Fin del contrato
+El contrato termina cuando se usa la última clase o cuando el Cliente pide la devolución. No se renueva por sí solo.
+@seguridad
+@convivencia
+@datos
+@quejas
+@ley
+@copias

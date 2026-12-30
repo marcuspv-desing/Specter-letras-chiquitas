@@ -1,0 +1,17 @@
+=== 04 | seguro | Colombia | ajuste | num | 
+PÓLIZA DE SEGURO DE HOGAR. Seguros Montelira (la aseguradora) y [NOMBRE DEL TOMADOR] (la persona asegurada).
+## cobertura Coberturas
+[[ok|La póliza cubre incendio, explosión, daños por agua y robo con violencia del contenido de la vivienda, hasta la suma asegurada de $90.000.000.]]
+## prima Prima
+[[ok|La prima anual es de $1.140.000, pagadera en doce cuotas.]] [[cobro|El fraccionamiento del pago tiene un cargo de financiación de $7.500 por cuota.]]
+@siniestro
+@pagoseg
+## deducible Deducible
+[[ok|En cada siniestro la persona asegurada asume el 10 % de la pérdida, con un mínimo de $600.000.]]
+## vigencia Vigencia
+[[ok|La póliza rige por un año desde la fecha de la portada.]] [[ren|Al vencimiento se renovará de forma automática por periodos anuales]], [[avi|a menos que una de las partes comunique por escrito lo contrario con 45 días de antelación.]] [[aum|En cada renovación la aseguradora fijará la prima según la siniestralidad y el índice de costos.]]
+## revocacion Revocación
+La persona asegurada puede revocar la póliza cuando quiera. [[pen|En ese caso la aseguradora devolverá la prima no causada menos un 20 % por gastos de expedición.]]
+@datos
+@quejas
+@ley

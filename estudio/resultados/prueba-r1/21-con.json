@@ -1,0 +1,14 @@
+{
+ "id": "21",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.019964500000000003,
+ "tokens_salida": 1140,
+ "fin": "end_turn",
+ "respuesta": "En este contrato **no encontré nada que te cueste más que la tarifa de $79.900 mensuales con impuestos, ni que te ate**, así que no hay frases que señalarte como riesgo. Según el texto, puedes terminar cualquier día pagando solo los días usados, el precio no sube en los primeros 24 meses y cualquier cambio posterior requiere que lo aceptes.\n\n**Antes de firmar**, pide los anexos (la cláusula 11 los menciona) y la portada con los canales de atención (cláusula 9), porque no vienen en lo que me pasaste y no pude revisarlos. También conviene preguntar:\n\n- Si me doy de baja, ¿tengo que devolver el equipo? ¿Cómo, en qué plazo y cuánto cobran si no lo devuelvo o se daña?\n- ¿Cómo aviso que quiero terminar y desde qué momento dejan de cobrarme?\n- ¿Hay recargo o corte si me atraso en el pago?\n- Si el servicio se interrumpe por un caso fortuito, ¿también se pausa el cobro?\n\n**No lo encontré en el texto:** renovación automática con algún costo, penalización por salir, plazo o forma de aviso para terminar, recargos por atraso, cobro por reposición del equipo, depósito ni cambios que la Empresa pueda hacer sin tu acuerdo. Sobre permanencia, el contrato dice expresamente que no hay.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo de tu país."
+}

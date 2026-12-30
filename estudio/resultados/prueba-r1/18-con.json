@@ -1,0 +1,14 @@
+{
+ "id": "18",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0248885,
+ "tokens_salida": 1568,
+ "fin": "end_turn",
+ "respuesta": "Lo más importante: **las sesiones que no uses en 90 días las pierdes sin devolución**, y **cancelar con menos de 12 horas de anticipación te descuenta la sesión**. El paquete cuesta Q 3,600 por 24 sesiones, es decir, Q 150 por sesión.\n\n### Vencimiento de las sesiones (Otros)\n> «Las sesiones no usadas en 90 días se pierden sin derecho a devolución.» (cláusula CUARTA)\n\n**Qué significa:** para usar las 24 sesiones necesitas ir unas 2 veces por semana. Si solo vas una vez por semana, usarías cerca de 13 y perderías unas 11 (alrededor de Q 1,650). El texto no dice desde cuándo se cuentan los 90 días: podría ser desde la firma, el pago o la primera sesión.\n\n**Pregunta:** ¿Desde qué fecha se cuentan los 90 días? ¿Se amplían si me enfermo, viajo, no hay horario disponible o la Empresa cancela una sesión?\n\n### Cancelación con poco aviso (penalización)\n> «La sesión que se cancele con menos de 12 horas de anticipación se descuenta del paquete como si se hubiera tomado.» (cláusula CUARTA)\n\n**Qué significa:** cada cancelación tardía te cuesta una sesión (Q 150). En esta frase no se hace excepción por enfermedad o emergencia. La cláusula OCTAVA trata de hechos imprevisibles e inevitables, pero no aclara cómo afecta a las sesiones.\n\n**Pregunta:** ¿Por qué medio aviso y cómo queda constancia? ¿Hay excepciones por enfermedad o emergencia? ¿Qué pasa si el entrenador cancela o no llega?\n\n### Cambio de entrenador o de sede (cambio unilateral)\n> «La Empresa puede sustituir al entrenador o trasladar las sesiones a otra sede cuando lo estime conveniente.» (cláusula SEXTA)\n\n**Qué significa:** pueden cambiarte de entrenador o de lugar sin pedir tu acuerdo. La cláusula no menciona que puedas salirte ni recibir dinero si el cambio no te sirve.\n\n**Pregunta:** Si la nueva sede me queda lejos o no quiero al nuevo entrenador, ¿me devuelven las sesiones que no usé?\n\n**Antes de firmar, pregunta también:** ¿cuándo vence el segundo pago? Si dejo de ir, ¿tengo que pagarlo igual? La cláusula TERCERA no lo aclara. Pide que las respuestas queden por escrito en el contrato.\n\n**No lo encontré en el texto:** renovación automática, permanencia mínima, multa por salir del contrato, plazo y forma de aviso para terminarlo, aumento de precio, cobros extra ni depósito.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo de tu país."
+}

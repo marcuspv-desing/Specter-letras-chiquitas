@@ -1,0 +1,17 @@
+=== 21 | internet | Colombia | prueba | num | limpio
+CONTRATO DE INTERNET SIN PERMANENCIA. Comunicaciones Frailejón Claro (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+Internet de 150 megas. La instalación y el equipo están incluidos en la tarifa.
+## tarifa Tarifa
+[[ok|La tarifa es de $79.900 mensuales, con impuestos.]] No hay cargos por instalación, por reconexión ni por factura.
+## plazo Duración
+El servicio se presta mes a mes, sin cláusula de permanencia. El Cliente puede terminarlo cualquier día y paga solo los días usados.
+## precios Estabilidad del precio
+La tarifa no subirá durante los primeros 24 meses. Todo cambio posterior requiere la aceptación expresa del Cliente; si no la da, conserva las condiciones originales.
+@soporte
+@mayor
+@datos
+@quejas
+@ley
+@copias

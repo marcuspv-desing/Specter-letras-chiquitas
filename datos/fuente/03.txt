@@ -1,0 +1,18 @@
+=== 03 | renta | Argentina | ajuste | art | confusa
+CONTRATO DE LOCACIÓN DE VIVIENDA. [NOMBRE DE LA PARTE LOCADORA] y [NOMBRE DE LA PARTE LOCATARIA].
+@inmueble
+## plazo Plazo
+La locación se pacta por veinticuatro meses desde la entrega de las llaves. [[ren|La permanencia en el inmueble una vez cumplido ese término, sin que medie manifestación en contrario de la parte locataria, importará conformidad con un nuevo período de igual extensión.]]
+## canon Canon locativo
+[[ok|El canon inicial es de $480.000 mensuales, a pagar del 1 al 10 de cada mes.]] [[aum|El canon se ajustará cada cuatro meses según la variación del índice de precios al consumidor.]]
+@reparaciones
+## garantia Depósito en garantía
+[[dep|La parte locataria entrega el equivalente a un mes de canon, que le será reintegrado dentro de los sesenta días de la restitución del inmueble, previa deducción de los importes que la parte locadora estime necesarios para reponerlo a su estado original.]]
+## rescision Resolución anticipada
+[[ok|La parte locataria podrá resolver el contrato una vez transcurridos seis meses.]] [[avi|Deberá notificarlo de manera fehaciente con dos meses de antelación]] y [[pen|abonará una suma igual al diez por ciento del saldo del canon futuro.]]
+@avisos
+@mayor
+## expensas Expensas y servicios
+[[cobro|Quedan a cargo de la parte locataria las expensas ordinarias, el consumo de los servicios y la tasa municipal de alumbrado, que no están comprendidos en el canon.]]
+@integridad
+@ley

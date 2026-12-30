@@ -1,0 +1,21 @@
+=== 22 | internet | Chile | prueba | ord | repartida
+CONTRATO DE PLAN MÓVIL CON EQUIPO. Telefonía Huemul Austral (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## plan Plan
+El plan incluye 80 GB de datos, llamadas ilimitadas y un teléfono nuevo del modelo indicado en la portada.
+## precio Precio
+[[ok|El plan cuesta $19.990 al mes.]] [[cobro|Consumidos los datos incluidos, cada GB adicional se cobra a $1.500 en forma automática.]]
+@soporte
+## equipo Equipo
+[[ok|El teléfono se entrega con un descuento de $240.000 sobre su precio de lista, sujeto a las condiciones del {ref:anexo}.]]
+@mayor
+## roaming Uso en el extranjero
+[[cobro|El uso de datos fuera del país se activa al cruzar la frontera y cuesta $8.990 por día.]]
+@datos
+@quejas
+## termino Término
+El Cliente puede terminar el plan móvil cuando lo desee.
+@ley
+#A anexo Condiciones del equipo
+[[perm.e|El descuento del equipo supone conservar el plan contratado, o uno superior, durante 24 meses.]]
+[[pen.e|Si el plan termina o baja de categoría antes, el Cliente restituye el descuento a razón de $10.000 por cada mes faltante.]]

@@ -1,0 +1,17 @@
+=== 11 | renta | Costa Rica | ajuste | num | limpio
+CONTRATO DE ALQUILER DE HABITACIÓN. [NOMBRE DE LA PARTE ARRENDADORA] y [NOMBRE DE LA PARTE ARRENDATARIA].
+@inmueble
+## precio Precio
+[[ok|El alquiler es de ₡165.000 al mes y se paga el día 1.]] Incluye agua, luz e internet. El precio no cambia durante el contrato.
+## plazo Plazo
+El contrato dura seis meses y termina en esa fecha sin necesidad de aviso. Si ambas partes quieren seguir, firmarán otro documento.
+## salida Salida anticipada
+La parte arrendataria puede irse antes, en cualquier momento, y solo paga los días que haya ocupado la habitación. No hay multa.
+## deposito Depósito
+No se pide depósito ni fiador.
+@reparaciones
+@convivencia
+@avisos
+@integridad
+@ley
+@copias

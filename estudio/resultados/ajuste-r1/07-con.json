@@ -1,0 +1,14 @@
+{
+ "id": "07",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "b6bec2ee19ae",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.026825299999999996,
+ "tokens_salida": 1781,
+ "fin": "end_turn",
+ "respuesta": "Lo más importante: **si das de baja el servicio antes de 12 meses, tendrás que pagar S/ 360 por la instalación.** Además, cada decodificador adicional y la reconexión por falta de pago se cobran aparte.\n\n### Permanencia de 12 meses y pago por salir antes\n> «El contrato es de plazo indeterminado, sin perjuicio de lo indicado en el Anexo A.» (artículo 5)\n\n> «El Cliente recibe la instalación sin costo por mantener activo el servicio un mínimo de doce meses.» (Anexo A)\n\n> «Quien solicite la baja antes de completar ese tiempo reembolsará el valor de la instalación, fijado en S/ 360.» (Anexo A)\n\n**Qué significa:** el contrato no tiene fecha de término, y la instalación solo te sale gratis si mantienes el servicio al menos un año. El texto no dice que los S/ 360 se reduzcan según los meses que ya hayas cumplido.\n\n**Pregunta:** ¿Desde qué fecha se cuentan los 12 meses? Si me voy en el mes 11, ¿pago los S/ 360 completos? ¿Debo pagar algo más? ¿Un corte del servicio afecta ese plazo?\n\n### Cobro por decodificadores adicionales\n> «El segundo decodificador y los siguientes se facturan a S/ 15 mensuales cada uno.» (artículo 3)\n\n**Qué significa:** se suma a la tarifa de S/ 119. Con dos decodificadores serían S/ 134 al mes, es decir, S/ 180 más al año.\n\n**Pregunta:** ¿Cuántos decodificadores me van a instalar y cuál será mi total mensual?\n\n### Otros: hechos que impiden cumplir el contrato\n> «Si un hecho ajeno a las partes y que no se pudo evitar impide cumplir el contrato, las obligaciones afectadas quedan en pausa mientras dure ese hecho.» (artículo 6)\n\n**Qué significa:** no queda claro qué pasa con tu pago si te quedas sin servicio por algo así. Podría entenderse que tu pago también se pausa, o que solo se pausa la obligación de la Empresa de darte el servicio y tú sigues pagando.\n\n**Pregunta:** Si no tengo servicio por un hecho de este tipo, ¿me descuentan esos días?\n\n### Reconexión por falta de pago\n> «La reconexión tras un corte por falta de pago cuesta S/ 25.» (artículo 7)\n\n**Qué significa:** si te cortan el servicio por no pagar, reconectarlo cuesta S/ 25.\n\n**Pregunta:** ¿Cuántos días de atraso hacen falta para el corte y hay otros recargos?\n\n**No lo encontré en el texto:**\n- Renovación automática por un nuevo periodo.\n- Forma y anticipación para pedir la baja, y desde cuándo surte efecto. Conviene preguntarlo antes de firmar.\n- Aumentos de precio.\n- Depósito y su devolución.\n- Cambios que la Empresa pueda hacer sin tu acuerdo.\n\nEl artículo 9 menciona canales de atención indicados en una «portada» que no está en lo que pegaste. Pídela.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo."
+}

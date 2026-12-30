@@ -1,0 +1,17 @@
+=== 05 | gimnasio | Chile | ajuste | num | limpio
+CONTRATO DE PLAN MENSUAL. Centro Deportivo Nubeverde (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+El plan da acceso a todas las salas y a dos clases dirigidas por semana. La primera evaluación física es gratuita.
+## precio Precio
+[[ok|El plan cuesta $28.900 al mes, IVA incluido, y se paga por adelantado.]] El valor pactado se mantiene mientras el plan siga vigente. No hay matrícula ni cargos de mantención.
+## duracion Duración
+El plan dura un mes y termina solo al cumplirse ese mes. Para seguir, el Cliente debe pagar expresamente un nuevo mes; no hay cobros automáticos.
+## baja Término
+El Cliente puede retirarse en cualquier momento, sin aviso previo y sin multa. La Empresa devuelve la parte no usada del mes en curso dentro de cinco días.
+@seguridad
+@convivencia
+@datos
+@quejas
+@ley
+@copias

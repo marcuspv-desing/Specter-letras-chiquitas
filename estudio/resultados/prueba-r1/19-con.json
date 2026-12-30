@@ -1,0 +1,14 @@
+{
+ "id": "19",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0272065,
+ "tokens_salida": 1865,
+ "fin": "end_turn",
+ "respuesta": "Lo más importante: te comprometes a **18 meses** y salir antes cuesta dinero. Además, la Empresa puede cambiar la velocidad avisando solo en su sitio web.\n\n### Permanencia y penalización por salir\n> «El plazo forzoso es de 18 meses. La cancelación anticipada se penaliza con el 20 % de las mensualidades restantes.» (cláusula 5)\n\n**Qué significa:** si cancelas antes, pagas el 20 % de lo que faltaba. Con la tarifa de $489, si faltan 12 meses serían $1,173.60, y si faltan 17 serían $1,662.60.\n\n**Pregunta:** ¿Cómo se pide la cancelación, con cuánta anticipación y desde cuándo cuenta? ¿Se cobra la penalización si cancelo por fallas o porque bajaron la velocidad? ¿Qué pasa al terminar los 18 meses?\n\n### Cambios unilaterales\n> «La Empresa podrá modificar la velocidad y las políticas de uso con un aviso en su sitio web.» (cláusula 9)\n\n**Qué significa:** podrían cambiar los 200 megas o las reglas de uso sin pedirte permiso, y quizá no te enteres si no revisas su página. La cláusula no dice que puedas cancelar sin penalización por ese cambio.\n\n**Pregunta:** ¿Pueden bajar la velocidad? Si la cambian, ¿me avisan directamente y puedo cancelar sin pagar?\n\n### Depósito\n> «El Cliente deja $500 pesos en garantía por el módem, que se devuelven a los 30 días de entregarlo sin daños.» (cláusula 6)\n\n**Qué significa:** dejas $500 y te los devuelven 30 días naturales después de entregar el módem sin daños. No dice qué cuenta como daño ni cuánto descuentan.\n\n**Pregunta:** ¿El desgaste normal cuenta como daño? ¿Me dan un comprobante al entregar el módem?\n\n### Cobro por factura impresa\n> «La entrega de factura impresa cuesta $20 pesos por mes.» (cláusula 3)\n\n**Qué significa:** si la recibes en papel, son $360 en 18 meses.\n\n**Pregunta:** ¿Hay factura digital gratis y cómo la elijo?\n\n### Recargo por pagar tarde\n> «El pago tardío genera un cargo de $75 pesos.» (cláusula 3)\n\n**Qué significa:** pagar después del día 10 te cuesta $75 extra.\n\n**Pregunta:** ¿El cargo se cobra una sola vez por cada mensualidad atrasada? ¿Qué pasa si el día 10 cae en fin de semana?\n\n**No lo encontré en el texto:** renovación automática, forma y plazo de aviso para cancelar, aumento de precio, ni costo de instalación o inscripción. Pide que te confirmen por escrito si la instalación cuesta algo.\n\nEl contrato menciona canales de atención «en la portada», que no venía en lo que pegaste; pídela antes de firmar.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo de tu país."
+}

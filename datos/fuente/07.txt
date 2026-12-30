@@ -1,0 +1,20 @@
+=== 07 | internet | Perú | ajuste | art | repartida
+CONTRATO DE INTERNET Y TELEVISIÓN. Redes Cóndor de Papel (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+Internet de 300 Mbps y paquete de 90 canales. La Empresa instala los equipos y verifica la señal en cada ambiente.
+## tarifa Tarifa
+[[ok|La tarifa mensual es de S/ 119.]] [[cobro|El segundo decodificador y los siguientes se facturan a S/ 15 mensuales cada uno.]]
+@soporte
+## plazo Plazo
+[[ok|El contrato es de plazo indeterminado, sin perjuicio de lo indicado en el {ref:anexo}.]]
+@mayor
+## suspension Falta de pago
+[[cobro|La reconexión tras un corte por falta de pago cuesta S/ 25.]]
+@datos
+@quejas
+@integridad
+@ley
+#A anexo Beneficio de instalación
+[[perm.p|El Cliente recibe la instalación sin costo por mantener activo el servicio un mínimo de doce meses.]]
+[[pen.p|Quien solicite la baja antes de completar ese tiempo reembolsará el valor de la instalación, fijado en S/ 360.]]

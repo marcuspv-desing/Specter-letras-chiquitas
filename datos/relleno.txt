@@ -1,0 +1,75 @@
+@definiciones
+## Definiciones
+Para efectos de este documento, "la Empresa" es quien presta el servicio o entrega el bien, y "el Cliente" es la persona que lo contrata. "Las Partes" son ambos en conjunto. Los títulos de las cláusulas solo sirven para facilitar la lectura.
+## Términos usados
+Las palabras en singular incluyen el plural y al revés. Cuando se habla de "días" se trata de días naturales, salvo que el texto diga otra cosa. Los encabezados son orientativos.
+@datos
+## Datos personales
+La Empresa usará los datos del Cliente solo para prestar el servicio contratado y para cumplir sus obligaciones fiscales. No los venderá ni los cederá con fines publicitarios. El Cliente puede pedir en cualquier momento que se le muestren, se corrijan o se eliminen.
+## Tratamiento de la información
+La información que entregue el Cliente se guardará de forma segura y se usará únicamente para la gestión de este contrato. Terminada la relación, se conservará solo el tiempo que marque la ley.
+@avisos
+## Avisos entre las partes
+Las comunicaciones se harán por escrito, en papel o por correo electrónico, a las direcciones indicadas en la portada. Quien cambie de dirección lo comunicará a la otra parte.
+## Notificaciones
+Todo aviso será válido cuando se envíe por un medio que deje constancia de su recepción. Las direcciones de contacto son las que figuran al inicio de este documento.
+@mayor
+## Fuerza mayor
+Ninguna de las partes responde por incumplimientos causados por hechos imprevisibles e inevitables, como terremotos, inundaciones o decisiones de la autoridad, mientras duren. La parte afectada lo comunicará a la otra tan pronto como pueda.
+## Caso fortuito
+Si un hecho ajeno a las partes y que no se pudo evitar impide cumplir el contrato, las obligaciones afectadas quedan en pausa mientras dure ese hecho.
+@ley
+## Ley aplicable
+Este contrato se rige por las leyes del lugar donde vive el Cliente. Los desacuerdos que no se resuelvan de forma amistosa se llevarán a los tribunales de ese mismo lugar o a la autoridad de consumo.
+## Solución de controversias
+Las partes intentarán resolver sus diferencias conversando. Si no lo logran, el Cliente conserva el derecho de acudir a la autoridad de consumo o a los tribunales de su domicilio.
+@quejas
+## Atención y quejas
+El Cliente puede presentar quejas en el mostrador, por teléfono o por correo electrónico. La Empresa entregará un número de seguimiento y contestará en un máximo de diez días hábiles.
+## Servicio de atención
+Las dudas y reclamaciones se reciben de lunes a viernes, de 9:00 a 18:00, en los canales indicados en la portada. Toda reclamación recibe un folio y una respuesta por escrito.
+@integridad
+## Validez del contrato
+Si una autoridad declara inválida alguna parte de este contrato, el resto conserva su efecto. Este documento y sus anexos contienen todo lo acordado entre las partes.
+## Acuerdo completo
+Este documento recoge la totalidad de lo pactado. La falta de validez de una cláusula no afecta a las demás.
+@copias
+## Ejemplares
+Este contrato se firma en dos ejemplares iguales, uno para cada parte. El Cliente recibe el suyo en el momento de la firma.
+## Entrega de copia
+El Cliente recibe una copia completa del contrato y de sus anexos al firmar, en papel o en formato digital, según prefiera.
+@seguridad
+## Seguridad de las instalaciones
+La Empresa mantiene sus instalaciones y equipos en buen estado, con las revisiones que exigen las normas locales, y cuenta con un botiquín y salidas de emergencia señalizadas.
+## Mantenimiento
+La Empresa revisa periódicamente los equipos y corrige las fallas que encuentre. Los trabajos programados se anuncian con antelación y procuran hacerse en horas de poca actividad.
+@soporte
+## Soporte técnico
+El soporte técnico está incluido en el servicio y se presta por teléfono y por chat todos los días del año. Las fallas generales tienen prioridad sobre las consultas.
+## Reparación de averías
+Las averías de la red o del equipo de la Empresa se reparan sin cargo. La Empresa comunicará al Cliente el plazo estimado de solución al abrir el reporte.
+@convivencia
+## Normas de convivencia
+Las personas usuarias tratarán con respeto a las demás y al personal, y cuidarán los espacios comunes. El reglamento completo está a la vista en la recepción.
+## Conducta
+Se pide a todas las personas un trato respetuoso y el cuidado del material compartido. No se permite fumar dentro de las instalaciones.
+@inmueble
+## Descripción del inmueble
+El inmueble cuenta con sala, cocina, baño y dos habitaciones, con instalaciones de agua, luz y gas en funcionamiento. El inventario firmado por ambas partes acompaña a este contrato.
+## Estado de la vivienda
+La vivienda se entrega limpia, pintada y con sus instalaciones en funcionamiento, tal como muestra el inventario con fotografías que ambas partes firman.
+@reparaciones
+## Reparaciones
+Las reparaciones necesarias para que el inmueble siga siendo habitable corresponden a la parte arrendadora, que las hará en un plazo razonable desde que reciba el aviso.
+## Conservación
+La parte arrendadora mantiene en buen estado la estructura, las tuberías y la instalación eléctrica. La parte arrendataria avisará de cualquier avería en cuanto la note.
+@siniestro
+## Cómo comunicar un siniestro
+La persona asegurada comunicará el siniestro por teléfono o por la página web en cuanto le sea posible, con una descripción de lo ocurrido y las fotografías que tenga.
+## Trámite del siniestro
+Recibido el aviso, la aseguradora asigna una persona responsable del caso, que informará por escrito de los documentos necesarios y de cada avance.
+@pagoseg
+## Pago de la indemnización
+La aseguradora pagará la indemnización dentro de los veinte días siguientes a la recepción de los documentos completos, por transferencia a la cuenta que indique la persona asegurada.
+## Plazo de indemnización
+Una vez aprobado el siniestro, la aseguradora transfiere la indemnización en un máximo de quince días y envía el detalle del cálculo.

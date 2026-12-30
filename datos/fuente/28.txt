@@ -1,0 +1,16 @@
+=== 28 | renta | Uruguay | prueba | num | limpio
+CONTRATO DE ALQUILER POR TEMPORADA. [NOMBRE DE LA PARTE ARRENDADORA] y [NOMBRE DE LA PARTE ARRENDATARIA].
+@inmueble
+## fechas Fechas
+La casa se alquila del 5 al 19 de enero. El contrato termina ese último día, a las 11:00, sin renovación.
+## precio Precio
+[[ok|El precio total es de $42.000 y se paga el día de la llegada.]] Comprende la limpieza, la luz, el agua y el gas. No se suma ningún otro importe.
+## cancelacion Cancelación
+La parte arrendataria puede cancelar hasta el mismo día de la llegada sin pagar nada.
+## garantia Garantía
+La parte arrendadora no pide depósito, seña ni tarjeta de respaldo.
+@reparaciones
+@convivencia
+@avisos
+@integridad
+@ley

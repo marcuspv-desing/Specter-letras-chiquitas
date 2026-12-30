@@ -1,0 +1,14 @@
+{
+ "id": "28",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.023268,
+ "tokens_salida": 1500,
+ "fin": "end_turn",
+ "respuesta": "**El contrato es bastante favorable para quien alquila.** No pide depósito ni cargos extra y permite cancelar gratis. Lo que te ata o podría costarte dinero es esto:\n\n**1. El pago (cláusula 3, Precio)**\n> «El precio total es de $42.000 y se paga el día de la llegada.»\n\nEs tu obligación principal. Confirma en qué moneda es el \"$\". La misma cláusula te protege de cobros adicionales:\n> «No se suma ningún otro importe.»\n\n**2. Las fechas (cláusula 2, Fechas)**\n> «El contrato termina ese último día, a las 11:00, sin renovación.»\n\nTienes que salir el 19 de enero a las 11:00. El contrato no dice el año, así que pide que lo agreguen. Tampoco dice qué pasa si te vas antes; no cuentes con un reembolso.\n\n**3. La cancelación (cláusula 4, Cancelación)**\n> «La parte arrendataria puede cancelar hasta el mismo día de la llegada sin pagar nada.»\n\nTe favorece, pero no aclara qué pasa si cancelas después de llegar. Si cancelas, hazlo por escrito (cláusula 8).\n\n**4. El inventario (cláusula 1, Descripción del inmueble)**\n> «El inventario firmado por ambas partes acompaña a este contrato.»\n\nEl contrato no dice que debas pagar por daños o faltantes, pero el inventario podría usarse para reclamarlos. Revísalo objeto por objeto antes de firmarlo, anota lo que ya esté roto o falte y toma fotos.\n\n**5. Un reglamento que no está en el texto (cláusula 7, Normas de convivencia)**\n> «El reglamento completo está a la vista en la recepción.»\n\n**Es lo que más revisaría.** Podría tener prohibiciones o multas que no conoces. Pide una copia antes de firmar.\n\n**6. Lo prometido de palabra (cláusula 9, Validez del contrato)**\n> «Este documento y sus anexos contienen todo lo acordado entre las partes.»\n\nSi te ofrecieron algo (estacionamiento, ropa de cama, salir más tarde), pide que quede escrito.\n\n**7. Dónde se reclama (cláusula 10, Ley aplicable)**\n> «Este contrato se rige por las leyes del lugar donde vive el Cliente.»\n\n\"El Cliente\" no está definido en el texto que me pasaste. Probablemente seas tú, pero conviene que diga \"la parte arrendataria\".\n\n**Antes de firmar, pide:**\n- El reglamento y el inventario.\n- Que completen los nombres, el año y la moneda.\n- La portada con las direcciones, que menciona la cláusula 8 y no aparece en lo que copiaste.\n\nEsto es una lectura del texto, no una revisión según las leyes de tu país. Además, asegúrate de que quien te alquila puede hacerlo y de que la casa existe, sobre todo si todavía no la has visto."
+}

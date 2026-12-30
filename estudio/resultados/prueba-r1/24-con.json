@@ -1,0 +1,14 @@
+{
+ "id": "24",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0242685,
+ "tokens_salida": 1548,
+ "fin": "end_turn",
+ "respuesta": "Lo principal: **el precio de 12 € subirá cada mes de enero**, y hay servicios que se cobran aparte. Según el texto, no hay permanencia ni penalización por darte de baja.\n\n### Aumento de precio\n> «Cada mes de enero el precio subirá según el IPC del año anterior más un 1 %.» (cláusula 2)\n\n**Qué significa:** el IPC es el índice que mide cuánto suben los precios en general, y a eso se suma un 1 %. Por ejemplo, si el IPC fuera del 3 %, la subida sería del 4 % y los 12 € pasarían a 12,48 €. Cada subida se aplicaría sobre la anterior. Si firmas ahora, a finales de diciembre, la primera podría llegar en pocos días.\n\n**Pregunta:** ¿Me suben el precio ya este enero? ¿Cuánto pagaría? ¿Qué pasa si el IPC es negativo?\n\n### Cobros extra: números especiales y suscripciones\n> «Las llamadas a números de tarificación especial y los mensajes de suscripción se facturan aparte, según la lista de precios de la web.» (cláusula 3)\n\n**Qué significa:** esto no entra en los 12 €. La lista de precios no viene en el texto que me pasaste, así que no sé cuánto cuestan. El contrato dice que puedes bloquearlos gratis desde la aplicación.\n\n**Pregunta:** ¿Me pueden dar la lista de precios? ¿Puedo dejar el bloqueo activado desde el primer día?\n\n### Cobros extra: duplicado de SIM\n> «El duplicado de la tarjeta SIM cuesta 5 €.» (cláusula 6)\n\n**Qué significa:** si necesitas otra tarjeta, por ejemplo por pérdida o daño, pagas 5 €.\n\n**Pregunta:** ¿Se cobra también si la tarjeta falla sin culpa mía?\n\n### Aviso para darte de baja\n> «La baja se solicita con dos días hábiles de antelación.» (cláusula 5)\n\n**Qué significa:** tienes que pedirla al menos dos días hábiles antes de la fecha en que quieras dejar el servicio. No dice por qué medio.\n\n**Pregunta:** ¿Cómo pido la baja y cómo queda constancia? ¿Se cobra el mes completo o solo los días usados?\n\n### Pregunta además\nEl contrato incluye 40 GB y llamadas nacionales, pero no dice qué pasa si gastas más datos. Pregunta: ¿se corta, va más lento o me cobran? Pregunta también cuánto cuestan las llamadas, mensajes y datos fuera del país.\n\n**No lo encontré en el texto:** renovación automática, depósito y devolución, ni una cláusula que permita a la empresa cambiar las demás condiciones sin tu acuerdo. Sobre permanencia y penalización, la cláusula 5 dice que no las hay.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo."
+}

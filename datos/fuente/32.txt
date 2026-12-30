@@ -1,0 +1,17 @@
+=== 32 | seguro | México | prueba | num | 
+PÓLIZA DE SEGURO DE AUTO. Seguros Cenzontle Mayor (la aseguradora) y [NOMBRE DE LA PERSONA ASEGURADA].
+## coberturas Coberturas
+[[ok|Daños materiales, robo total, responsabilidad civil y asistencia vial con dos servicios de grúa al año.]]
+## prima Prima
+[[ok|La prima anual es de $11,400 pesos.]] [[cobro|El pago en parcialidades aumenta la prima un 8 %.]]
+## deducible Deducible
+[[ok|El deducible es del 5 % en daños materiales y del 10 % en robo total.]]
+@siniestro
+@pagoseg
+## vigencia Vigencia
+[[ok|La vigencia es anual.]] [[ren|La póliza se renovará en automático con cargo a la tarjeta registrada]] [[avi|si no hay instrucción contraria 20 días antes del vencimiento]], [[aum|con la prima que resulte de la tarifa vigente en ese momento.]]
+## cancelacion Cancelación
+[[pen|Si la persona asegurada cancela después de los primeros 30 días, la aseguradora retendrá la prima devengada más un 25 % de la restante.]]
+@datos
+@quejas
+@ley

@@ -1,0 +1,18 @@
+=== 25 | renta | España | prueba | ord | 
+CONTRATO DE ARRENDAMIENTO DE VIVIENDA. [NOMBRE DE LA PARTE ARRENDADORA] y [NOMBRE DE LA PARTE ARRENDATARIA].
+@inmueble
+## duracion Duración
+[[ok|El contrato dura un año.]] [[ren|Llegado el vencimiento, se prorroga por plazos anuales hasta un máximo de cinco años]], [[avi|salvo que la parte arrendataria comunique con treinta días de antelación su voluntad de no seguir.]]
+## renta Renta
+[[ok|La renta es de 780 € al mes, a pagar en los siete primeros días.]] [[aum|En cada aniversario se actualizará con el índice oficial de referencia.]]
+## fianza Fianza y garantía adicional
+[[dep|Se entrega una mensualidad de fianza y otra como garantía adicional, que se restituyen en el plazo de un mes desde la devolución de las llaves, descontados los daños y recibos pendientes.]]
+@reparaciones
+## gastos Gastos
+[[cobro|La comunidad, el agua, la electricidad y la tasa de basuras son de cuenta de la parte arrendataria.]]
+## desistimiento Desistimiento
+[[ok|Pasados seis meses, la parte arrendataria puede desistir]] [[avi|avisando con treinta días.]] [[pen|En ese caso indemnizará con una mensualidad por cada año que quede por cumplir, prorrateada.]]
+@avisos
+@mayor
+@integridad
+@ley

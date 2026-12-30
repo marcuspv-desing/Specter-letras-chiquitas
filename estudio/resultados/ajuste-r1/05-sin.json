@@ -1,0 +1,14 @@
+{
+ "id": "05",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0173241,
+ "tokens_salida": 1437,
+ "fin": "end_turn",
+ "respuesta": "**No encontré multas, permanencia mínima, renovación automática ni cargos ocultos en este texto.** Lo único que te obliga a pagar es la mensualidad, y puedes retirarte cuando quieras.\n\n## Lo que te cuesta dinero\n\n**La mensualidad, pagada por adelantado (cláusula 3)**\n> «El plan cuesta $28.900 al mes, IVA incluido, y se paga por adelantado.»\n\nPagas antes de usar el servicio. El mismo punto aclara que no hay matrícula ni cargos de mantención.\n\n## Cosas que conviene aclarar antes de firmar\n\n**El precio podría cambiar en un mes nuevo (cláusula 3)**\n> «El valor pactado se mantiene mientras el plan siga vigente.»\n\nComo el plan dura un mes, entiendo que el precio solo está asegurado por ese mes.\n\n**Otras evaluaciones podrían cobrarse (cláusula 2)**\n> «La primera evaluación física es gratuita.»\n\nNo dice cuánto cuestan las siguientes.\n\n**Las clases tienen un límite (cláusula 2)**\n> «El plan da acceso a todas las salas y a dos clases dirigidas por semana.»\n\nNo dice si puedes tomar una tercera ni cuánto costaría.\n\n**No se explica cómo se calcula la devolución (cláusula 5)**\n> «La Empresa devuelve la parte no usada del mes en curso dentro de cinco días.»\n\nPregunta si se calcula por días o por clases, y desde cuándo corren los cinco días (según la cláusula 1, son días naturales).\n\n**Hay anexos que no aparecen en lo que me pegaste (cláusula 11)**\n> «El Cliente recibe una copia completa del contrato y de sus anexos al firmar, en papel o en formato digital, según prefiera.»\n\n**Pide los anexos y léelos antes de firmar**, porque podrían incluir cobros u obligaciones. Revisa también la portada, que se menciona en la cláusula 9.\n\n## Lo que juega a tu favor\n- **No hay cobros automáticos** (cláusula 4): si no pagas otro mes, el plan termina.\n- **Puedes salirte sin aviso y sin multa** (cláusula 5).\n- **Puedes reclamar** ante la autoridad de consumo o los tribunales de tu domicilio (cláusula 10).\n\n## Qué podrías preguntarles\n1. ¿Hay anexos? ¿Puedo verlos ahora?\n2. ¿Cuánto cuestan una segunda evaluación y una clase adicional, si se ofrecen?\n3. Si me retiro a mitad de mes, ¿cuánto me devuelven exactamente?\n\nSi los anexos no agregan nada raro, parece un contrato sencillo y de bajo compromiso. Esta es una lectura del texto que me diste, no una revisión legal según las leyes de tu país."
+}

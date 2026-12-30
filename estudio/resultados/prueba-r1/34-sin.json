@@ -1,0 +1,14 @@
+{
+ "id": "34",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.020612000000000002,
+ "tokens_salida": 1224,
+ "fin": "end_turn",
+ "respuesta": "**No veo ninguna penalidad, renovación automática, permanencia mínima ni cargo escondido.** Lo único que se paga según este texto es la prima. Hay, eso sí, algunos puntos que conviene conocer.\n\n## Lo que te cuesta dinero\n\n**1. El precio: $18.000, una sola vez.** Cláusula 2 (Prima):\n\n> «La prima es de $18.000 por los tres meses y se paga una sola vez. No hay gastos de emisión.»\n\n**2. La cobertura es limitada.** Cubre robo y daño *total*, así que un arreglo por un daño parcial (una rueda doblada, por ejemplo) lo pagarías tú. Tampoco menciona el robo de partes sueltas; pregunta si está cubierto. Cláusula 1 (Cobertura):\n\n> «Robo y daño total de la bicicleta descripta en la portada, por su valor de compra y sin franquicia.»\n\n\"Sin franquicia\" es bueno: no te descuentan una parte de la indemnización.\n\n## Lo que te ata\n\nMuy poco. El seguro termina solo. Cláusula 3 (Vigencia):\n\n> «El seguro termina a los tres meses. No se renueva: si la persona asegurada quiere otro periodo, lo contrata de nuevo.»\n\nTen presente la fecha, porque después quedas sin cobertura.\n\nAdemás, puedes salirte antes y recuperar lo proporcional. Cláusula 4 (Renuncia):\n\n> «La persona asegurada puede renunciar cuando quiera y recibe la parte de la prima que corresponda a los días no transcurridos, sin descuentos.»\n\n## Lo que preguntaría antes de firmar\n\n**Qué documentos piden para pagar.** El plazo de veinte días empieza cuando están \"completos\", pero el texto no dice cuáles son. Cláusula 6 (Pago de la indemnización):\n\n> «La aseguradora pagará la indemnización dentro de los veinte días siguientes a la recepción de los documentos completos, por transferencia a la cuenta que indique la persona asegurada.»\n\nComo paga el valor de compra, guarda la factura y fotos de la bicicleta.\n\n**Qué dice la portada.** No está en lo que me pegaste. Revisa que describa bien tu bicicleta y su valor, y que no agregue exclusiones o condiciones (candado obligatorio, lugar donde guardarla, etc.). Pide también cualquier anexo o \"condiciones generales\", si existen.\n\n**Un detalle de redacción.** Las cláusulas 1 a 6 hablan de \"aseguradora\" y \"persona asegurada\", pero de la 7 a la 10 dicen \"Empresa\" y \"Cliente\", sin definirlos. Parece que se refieren a los mismos, pero puedes pedir que lo aclaren.\n\nEste análisis se basa solo en el texto que compartiste."
+}

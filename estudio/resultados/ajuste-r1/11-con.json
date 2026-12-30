@@ -1,0 +1,14 @@
+{
+ "id": "11",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "b6bec2ee19ae",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0166913,
+ "tokens_salida": 850,
+ "fin": "end_turn",
+ "respuesta": "En este contrato no encontré nada que te ate ni cobros aparte del alquiler de ₡165.000 al mes, que incluye agua, luz e internet y no cambia durante los seis meses (cláusulas 2 y 3). Puedes irte antes pagando solo los días que hayas ocupado la habitación, sin multa, y no se pide depósito ni fiador (cláusulas 4 y 5); como no hay nada que señalar, no incluyo citas.\n\nAntes de firmar, pide el inventario con fotografías que menciona la cláusula 1, porque no viene en el texto que me pasaste, y revisa que coincida con el estado real de la habitación. También puedes preguntar quién es «el Cliente» de las cláusulas 10 y 11 y pedir que diga «la parte arrendataria», si se refiere a ti.\n\n**No lo encontré en el texto:** renovación automática (la cláusula 3 dice que termina sin aviso), permanencia mínima, penalización por salir, plazo de aviso para irte, aumento de precio, cobros extra, depósito ni cambios unilaterales.\n\nEsto no es asesoría legal."
+}

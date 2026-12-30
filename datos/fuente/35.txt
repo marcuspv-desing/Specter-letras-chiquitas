@@ -1,0 +1,19 @@
+=== 35 | seguro | Perú | prueba | ord | repartida
+SEGURO DE SALUD FAMILIAR. Seguros Gallito Andino (la aseguradora) y [NOMBRE DE LA PERSONA ASEGURADA].
+## cobertura Cobertura
+[[ok|Consultas, exámenes y hospitalización en la red de clínicas asociadas, hasta S/ 400,000 al año por persona.]]
+## prima Prima
+[[ok|La prima es de S/ 310 mensuales por el grupo familiar.]]
+## copagos Copagos
+[[cobro|Cada consulta tiene un copago de S/ 45 y cada hospitalización, uno del 15 % de la cuenta.]]
+@siniestro
+## carencia Periodo de espera
+[[ok|Las cirugías programadas se cubren desde el décimo mes.]]
+@pagoseg
+## vigencia Vigencia
+[[ok|La vigencia es anual y sigue lo previsto en las {ref:finales}.]]
+@datos
+@quejas
+## finales Disposiciones finales
+Los anexos forman parte de la póliza. [[ren|A su vencimiento la póliza se renueva por un año más]], [[avi|salvo carta de la persona asegurada recibida con 40 días de antelación.]] El idioma del contrato es el español. [[aum|La prima renovada incorporará la inflación médica que calcule la propia aseguradora.]] [[cam|La red de clínicas puede variar durante la vigencia sin que ello modifique la prima.]]
+@ley

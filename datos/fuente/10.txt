@@ -1,0 +1,18 @@
+=== 10 | suscripción | Uruguay | ajuste | num | 
+CONTRATO DE MONITOREO DE ALARMA. Vigilancia Ceibo Lunar (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+Monitoreo de la alarma las 24 horas y aviso a los contactos que indique el Cliente. La Empresa instala un panel, dos sensores y una sirena.
+## precio Precio
+[[ok|El abono es de $1.290 por mes.]] [[aum|El abono se reajusta cada enero y cada julio según la inflación más tres puntos.]]
+## equipos Equipos en comodato
+[[ok|Los equipos siguen siendo de la Empresa.]] [[cobro|Las visitas técnicas por falsas alarmas se cobran a $900 cada una a partir de la segunda en el mismo año.]]
+@soporte
+## plazo Plazo
+[[perm|El plazo mínimo es de 24 meses.]] [[pen|La cancelación previa obliga a pagar tres abonos y el retiro de los equipos, de $2.400.]]
+## fin Finalización
+Cumplido el plazo mínimo, el servicio sigue mes a mes. [[avi|Para darlo de baja, el Cliente avisará con 60 días de anticipación.]]
+@mayor
+@datos
+@quejas
+@ley

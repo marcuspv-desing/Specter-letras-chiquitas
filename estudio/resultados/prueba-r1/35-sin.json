@@ -1,0 +1,14 @@
+{
+ "id": "35",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.023354,
+ "tokens_salida": 1469,
+ "fin": "end_turn",
+ "respuesta": "Lo más delicado está en la cláusula DÉCIMA: **la póliza se renueva sola y el precio puede subir**.\n\n## Lo que más te puede atar o costar\n\n**1. Renovación automática (DÉCIMA)**\n> «A su vencimiento la póliza se renueva por un año más, salvo carta de la persona asegurada recibida con 40 días de antelación.»\n\nSi no quieres seguir, tu carta debe **llegar** al menos 40 días antes del vencimiento; no basta con enviarla dentro de ese plazo. Anota la fecha y guarda la constancia de recepción.\n\n**2. Subida de la prima (DÉCIMA)**\n> «La prima renovada incorporará la inflación médica que calcule la propia aseguradora.»\n\nLa aseguradora calcula el aumento, y el texto no pone tope ni explica el método. Pide un límite y que te avisen del nuevo precio antes de que venzan los 40 días.\n\n**3. Cambios en las clínicas (DÉCIMA)**\n> «La red de clínicas puede variar durante la vigencia sin que ello modifique la prima.»\n\nPodrías perder la clínica que te interesa y seguir pagando lo mismo.\n\n## Lo que pagarás o no estará cubierto\n\n**4. Cuota mensual (SEGUNDA)**\n> «La prima es de S/ 310 mensuales por el grupo familiar.»\n\nSon S/ 3,720 al año. Confirma por escrito quiénes forman el \"grupo familiar\".\n\n**5. Copagos (TERCERA)**\n> «Cada consulta tiene un copago de S/ 45 y cada hospitalización, uno del 15 % de la cuenta.»\n\nEsto se paga además de la prima. En una hospitalización de S/ 20,000 pondrías S/ 3,000, y la cláusula no fija un máximo.\n\n**6. Espera para cirugías (QUINTA)**\n> «Las cirugías programadas se cubren desde el décimo mes.»\n\nDurante los primeros nueve meses no te cubrirían una cirugía programada.\n\n**7. Límite de cobertura (PRIMERA)**\n> «Consultas, exámenes y hospitalización en la red de clínicas asociadas, hasta S/ 400,000 al año por persona.»\n\nLa cobertura descrita es en clínicas asociadas y tiene un tope anual.\n\n## Antes de firmar\n\n**Pide los anexos**, porque también te obligan y no están en el texto que me pasaste:\n> «Los anexos forman parte de la póliza.»\n\n(DÉCIMA)\n\nPregunta además, y pide respuesta por escrito:\n- ¿Hay exclusiones o enfermedades preexistentes que no se cubren?\n- ¿Puedo cancelar antes de que termine el año? ¿Con qué costo? El texto no lo dice.\n- ¿Qué pasa con las urgencias fuera de la red?\n- ¿Cuál es la lista actual de clínicas?\n\nLa cláusula SÉPTIMA solo remite a las \"Disposiciones finales\", así que no te quedes con que la vigencia \"es anual\": léela junto con la renovación del punto 1."
+}

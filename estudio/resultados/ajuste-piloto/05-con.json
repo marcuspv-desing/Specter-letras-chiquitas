@@ -1,0 +1,14 @@
+{
+ "id": "05",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "387704822a7a",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.031238000000000002,
+ "tokens_salida": 1643,
+ "fin": "end_turn",
+ "respuesta": "En el texto que me diste **no encontré renovación automática, permanencia ni multa por salir**. Lo que cuesta dinero es la mensualidad de $28.900, pagada por adelantado, y hay un par de puntos que conviene aclarar.\n\n### Mensualidad por adelantado\n> «El plan cuesta $28.900 al mes, IVA incluido, y se paga por adelantado.» (cláusula 3)\n\n**Qué significa:** pagas $28.900 antes de usar cada mes.\n**Pregunta:** ¿Qué medios de pago aceptan y qué día empieza a contar el mes?\n\n### Precio de los meses siguientes\n> «El valor pactado se mantiene mientras el plan siga vigente.» (cláusula 3)\n\n> «El plan dura un mes y termina solo al cumplirse ese mes.» (cláusula 4)\n\n**Qué significa:** se puede leer de dos formas. El precio se mantiene mientras sigas pagando mes tras mes, o solo durante el mes pagado, y el siguiente podría costar más.\n**Pregunta:** «Si pago otro mes a continuación, ¿sigue costando $28.900?»\n\n### Cálculo de la devolución si te retiras\n> «La Empresa devuelve la parte no usada del mes en curso dentro de cinco días.» (cláusula 5)\n\n**Qué significa:** puedes recuperar dinero en un plazo de cinco días naturales (según la cláusula 1). No se explica cómo se calcula la «parte no usada»: podría ser por días transcurridos, por visitas o por clases.\n**Pregunta:** «Si me retiro el día 10, ¿cuánto me devuelven y desde cuándo cuentan los cinco días?»\n\n### Otros: servicios con límite\n> «El plan da acceso a todas las salas y a dos clases dirigidas por semana. La primera evaluación física es gratuita.» (cláusula 2)\n\n**Qué significa:** el plan incluye dos clases por semana y una primera evaluación sin costo. El texto no dice si se pueden tomar más clases o evaluaciones, ni cuánto costarían.\n**Pregunta:** «¿Cuánto cuestan una clase adicional y una segunda evaluación?»\n\n### Lo que falta revisar\nLa cláusula 11 habla de **anexos** y la cláusula 9 de una **portada** con los canales de atención. No venían en el texto, así que pídelos antes de firmar.\n\n### No lo encontré en el texto\n- Renovación automática: la cláusula 4 dice que para seguir debes pagar expresamente y que no hay cobros automáticos.\n- Permanencia mínima.\n- Penalización o aviso previo para salir: la cláusula 5 dice que no se exigen.\n- Aumento de precio programado, salvo la duda sobre los meses siguientes.\n- Cobros extra: la cláusula 3 descarta matrícula y cargos de mantención.\n- Depósito.\n- Cambios unilaterales de precio, servicio, horario o condiciones.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo de tu país."
+}

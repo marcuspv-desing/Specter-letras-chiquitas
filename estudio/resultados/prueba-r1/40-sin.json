@@ -1,0 +1,14 @@
+{
+ "id": "40",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.024658,
+ "tokens_salida": 1495,
+ "fin": "end_turn",
+ "respuesta": "Lo que más pesa es que **pagas un año por adelantado, se renueva solo y no te devuelven los meses que no uses.**\n\n**1. Pago anual por adelantado (Artículo 3)**\n\n> «El plan básico cuesta $39.000 mensuales, facturados por año anticipado.»\n\nAunque el precio se muestra por mes, se cobra el año completo: **$468.000** de una vez.\n\n**2. Renovación automática (Artículo 5)**\n\n> «Cada año se factura un nuevo periodo sin trámite adicional.»\n\nSi no cancelas antes de la siguiente factura, te cobran otro año. El contrato no dice que vayan a avisarte.\n\n**3. Sin devolución al cancelar (Artículo 7)**\n\n> «La cancelación detiene la factura siguiente y no genera devolución de los meses no usados.»\n\nPuedes cancelar cuando quieras, pero si lo haces en el segundo mes, no recuperas los otros diez.\n\n**4. Te pueden quitar funciones de tu plan (Artículo 10)**\n\n> «La Empresa puede mover funciones de un plan a otro superior.»\n\nAlgo que usas podría pasar a un plan más caro, incluso con el año ya pagado. El contrato no prevé aviso, compensación ni salida con reembolso.\n\n**5. Límite de usuarios y facturas (Anexo A)**\n\n> «El plan básico incluye un usuario y 50 facturas al mes.»\n\nSi necesitas que otra persona entre, este plan no lo incluye.\n\n**6. Cobro por facturas extra (Anexo A)**\n\n> «Cada factura por encima del límite cuesta $600 y se carga a fin de mes.»\n\nPor ejemplo, con 80 facturas en un mes pagarías $18.000 adicionales.\n\n**7. Cobro por llevarte tus datos (Anexo A)**\n\n> «La exportación completa de los datos al cerrar la cuenta tiene un valor único de $120.000.»\n\nEsto encarece irte. El Artículo 8 permite pedir que te muestren tus datos, pero no dice que eso incluya una exportación completa gratis.\n\n**Qué pedir por escrito antes de firmar**\n- Pago mensual, o devolución proporcional si cancelas.\n- Aviso antes de cada renovación, por ejemplo 30 días antes.\n- Que no te quiten funciones durante el periodo pagado, o que puedas salir con reembolso.\n- Exportación de tus datos sin costo.\n- Que te muestren los precios de los otros planes. El Anexo A que me pasaste solo trae los límites del básico.\n\nAntes de decidir, **cuenta cuántas facturas haces en tu mes más fuerte y cuántas personas usarán el programa.** Si firmas, anota la fecha de renovación y cancela con anticipación si no quieres seguir.\n\nLas leyes de consumo de donde vives podrían limitar algunas de estas condiciones. No sé cuál es tu país; si me lo dices, te indico qué conviene consultar."
+}

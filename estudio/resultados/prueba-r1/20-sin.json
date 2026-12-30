@@ -1,0 +1,14 @@
+{
+ "id": "20",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.025448,
+ "tokens_salida": 1586,
+ "fin": "end_turn",
+ "respuesta": "Hay **tres cosas** que te pueden costar dinero o atarte: el aumento del precio, el cargo por irte antes del año y la devolución del equipo.\n\n### 1. El precio sube a los 3 meses, sin aviso (Artículo 3)\n\n> «Las bonificaciones otorgadas al momento del alta son de carácter transitorio y su cese, que operará a los noventa días, no requerirá comunicación; el abono sin bonificar es de $34.000.»\n\nLos $21.500 son un precio promocional. A los 90 días pasas a pagar $34.000, es decir, **$12.500 más por mes**, y no tienen que avisarte. Si los precios no cambiaran, el primer año serían unos **$370.500** (3 meses a $21.500 y 9 a $34.000).\n\n### 2. Irte antes de los 12 meses tiene costo (Artículo 5)\n\n> «No obstante, el Cliente reconoce que el costo de alta, valuado en $60.000, se amortiza a lo largo de los primeros doce meses, por lo que la desconexión en ese lapso tornará exigible la porción no amortizada.»\n\nAunque el contrato diga que es por tiempo indeterminado, en la práctica te ata un año: si das de baja antes, pagas la parte de los $60.000 que falte \"cubrir\". No dice cómo se calcula. **Si fuera en partes iguales** ($5.000 por mes), al irte después de 4 meses deberías $40.000.\n\nTal como está redactado, tampoco hace excepción si te vas porque el servicio funciona mal.\n\n### 3. Si no devuelves el equipo a tiempo, te lo cobran (Artículo 7)\n\n> «El equipo no restituido dentro de los diez días de la baja se facturará a su valor de reposición, según lista vigente.»\n\nEl equipo es prestado. Tienes 10 días desde la baja para devolverlo, y el contrato no dice cuánto vale ni incluye la lista.\n\n### Qué pedir antes de firmar, por escrito\n\n- Cuánto pagarás desde el cuarto mes, y si ese precio puede subir y cómo te avisarían.\n- Una tabla con lo que deberías si te das de baja en cada mes del primer año.\n- Que no te cobren ese cargo si te vas por fallas del servicio o por un aumento de precio.\n- El valor actual del equipo, dónde y cómo se devuelve, y que te den un comprobante al entregarlo.\n\nEl resto no me parece que agregue cargos. Solo preguntaría, por el Artículo 6 (fuerza mayor), si te descuentan del abono los días sin servicio, porque no lo aclara.\n\nEsta es una lectura del texto que me pasaste, no una revisión legal. Si hay anexos, una portada con condiciones o una lista de precios, pídelos antes de firmar. Ante dudas, puedes consultar a la oficina de defensa del consumidor de tu localidad."
+}

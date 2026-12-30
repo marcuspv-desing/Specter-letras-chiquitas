@@ -1,0 +1,19 @@
+=== 33 | seguro | Chile | prueba | art | confusa
+SEGURO DE VIAJE ANUAL. Aseguradora Pudú Viajero (la aseguradora) y [NOMBRE DE LA PERSONA ASEGURADA].
+## cobertura Cobertura
+[[ok|Asistencia médica hasta USD 60.000 por viaje, pérdida de equipaje hasta USD 800 y regreso anticipado por urgencia familiar.]]
+## prima Prima
+[[ok|La prima anual es de $96.000.]]
+## duracion Límite por viaje
+[[ok|Cada viaje está cubierto por un máximo de 45 días seguidos.]]
+@siniestro
+@pagoseg
+## anualidad Anualidad
+[[ren|La cobertura tendrá carácter continuo, entendiéndose que el silencio de la persona asegurada al término de cada anualidad vale como solicitud de una nueva.]]
+## tecnica Ajuste técnico
+[[aum|La prima de cada anualidad será la que corresponda al tramo de edad alcanzado y a los resultados técnicos de la cartera.]] [[cam|La aseguradora podrá, por iguales razones, restringir destinos y rebajar límites durante la vigencia.]]
+## efectos Efectos de la renuncia
+[[pen|La renuncia de la persona asegurada producirá efectos solo para lo sucesivo, sin que la prima satisfecha sea objeto de restitución alguna.]]
+@datos
+@quejas
+@ley

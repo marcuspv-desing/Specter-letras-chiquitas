@@ -1,0 +1,14 @@
+{
+ "id": "16",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0137345,
+ "tokens_salida": 495,
+ "fin": "end_turn",
+ "respuesta": "En este texto no encontré nada que te cueste dinero extra ni que te ate, así que no hay frases que señalar: pagas USD 45 una sola vez, no se renueva solo y puedes pedir la devolución de las clases sin usar (por la proporción, serían USD 4,50 por clase). Falta el reglamento que menciona la cláusula 7, que está en la recepción; pide leerlo antes de firmar y pregunta si incluye algún cobro, plazo o penalización.\n\n**No lo encontré en el texto:** renovación automática, permanencia, penalización por salir, plazo o forma de aviso para salir, aumento de precio, cobros extra, depósito, cambios unilaterales ni otros costos como exclusiones o deducibles.\n\nEsto no es asesoría legal."
+}

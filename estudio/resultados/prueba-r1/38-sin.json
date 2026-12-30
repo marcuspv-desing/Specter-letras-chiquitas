@@ -1,0 +1,14 @@
+{
+ "id": "38",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.024064000000000002,
+ "tokens_salida": 1494,
+ "fin": "end_turn",
+ "respuesta": "**No firmes todavía.** Lo más delicado es que te comprometes a pagar todo el programa (12 meses) aunque dejes de ir.\n\n## 1. Pagas aunque abandones (lo más grave)\n\n**Cláusula CUARTA (Alcance de la inscripción):**\n\n> «La inscripción se entiende hecha por el programa en su conjunto y no por niveles sueltos.»\n\n> «En consecuencia, la inasistencia o el abandono no relevan al Cliente del pago de las colegiaturas del programa.»\n\nSi te enfermas, te mudas, pierdes el empleo o no te gustan las clases, te pueden seguir cobrando. El contrato no prevé ninguna forma de cancelar.\n\n## 2. Cuánto dura\n\n**Cláusula SEGUNDA (Programa):**\n\n> «El programa consta de seis niveles de dos meses, con cuatro horas de clase por semana y material digital.»\n\nSon 6 × 2 = **12 meses**.\n\n## 3. Cuánto cuesta\n\n**Cláusula TERCERA (Colegiatura):**\n\n> «La colegiatura es de $1,750 pesos mensuales.»\n\n> «La certificación de cada nivel, requisito para pasar al siguiente, tiene un costo de $900 pesos.»\n\n| Concepto | Cálculo | Total |\n|---|---|---|\n| Colegiaturas | 12 × $1,750 | $21,000 |\n| Certificaciones | 6 × $900 | $5,400 |\n| **Programa completo** | | **$26,400** |\n\nLa certificación es un cobro aparte, y sin ella no avanzas de nivel.\n\n## 4. Te pueden cambiar las condiciones\n\n**Cláusula SEXTA (Grupos):**\n\n> «Los horarios, la modalidad y el profesorado son indicativos y podrán ajustarse, incluso de presencial a en línea, según la conformación de los grupos.»\n\nPodrías inscribirte a clases presenciales en un horario que te acomoda y terminar en línea o en otro horario. Junto con la cláusula CUARTA, tendrías que seguir pagando.\n\n## Qué pedir antes de firmar (por escrito, en el contrato)\n\n- **Cancelación:** «El Cliente puede cancelar en cualquier momento con 30 días de aviso, sin pagar las colegiaturas posteriores ni penalización». Esto debe sustituir a la cláusula CUARTA.\n- **Cambios:** si cambian el horario, la modalidad o el profesor y no te conviene, puedes cancelar sin costo.\n- **Precios:** que la colegiatura y la certificación no suban durante los 12 meses. El contrato no lo dice.\n- **Suspensiones:** que no pagues mientras no haya clases por fuerza mayor. La cláusula OCTAVA no lo aclara.\n- **Reglamento:** pide una copia y léela, porque la cláusula QUINTA remite a uno que está en recepción.\n\nLas demás cláusulas no me parece que te generen cobros ni ataduras importantes.\n\nQue esté escrito no garantiza que la cláusula CUARTA sea válida. Si estás en México, puedes consultar a **PROFECO** antes de firmar, o también si ya firmaste y quieren cobrarte."
+}

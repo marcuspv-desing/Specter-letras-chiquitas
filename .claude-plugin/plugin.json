@@ -1,0 +1,8 @@
+{
+  "name": "specter-letra-chica",
+  "version": "0.1.0",
+  "description": "Encuentra lo que te cuesta dinero o te ata en contratos cotidianos, con cita literal y ubicación. No da opinión legal.",
+  "author": { "name": "Specter Control" },
+  "license": "MIT",
+  "keywords": ["contratos", "español", "consumo", "letra chica"]
+}

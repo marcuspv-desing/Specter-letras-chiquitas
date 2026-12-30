@@ -1,0 +1,14 @@
+{
+ "id": "37",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0235,
+ "tokens_salida": 1534,
+ "fin": "end_turn",
+ "respuesta": "Lo más importante: **es una suscripción que te cobra cada semana hasta que la pauses o la des de baja.**\n\n**1. Cobro automático (cláusula 4, Pedido semanal)**\n> «La suscripción es semanal y continua: si el Cliente no la pausa, la caja se prepara y se cobra.»\n\nNo tienes que pedir nada para que te cobren. Si te olvidas o estás de viaje, pagas igual. A precio normal y con envío, son unos 188 € cada cuatro semanas.\n\n**2. Plazo para pausar o cancelar (cláusula 4)**\n> «La pausa o la baja debe hacerse antes de las 23:59 del miércoles anterior a la entrega.»\n\nSi te pasas del plazo, cuenta con que esa caja se cobrará. El contrato no dice **cómo** se pausa o se da de baja.\n\n**3. El envío se paga aparte (cláusula 3, Precio)**\n> «Cada caja cuesta 42 €. El envío, de 4,99 €, no está incluido en ese importe.»\n\nCada caja te cuesta en realidad **46,99 €**.\n\n**4. El descuento dura poco (cláusula 3)**\n> «El descuento del 50 % se aplica solo a las dos primeras cajas.»\n\nSi el descuento es solo sobre la caja y no sobre el envío, pagarás 25,99 € las dos primeras veces y 46,99 € desde la tercera.\n\n**5. Poco tiempo para reclamar (cláusula 6, Devoluciones)**\n> «La Empresa repone o devuelve el importe de los productos en mal estado que se comuniquen en 48 horas.»\n\nRevisa la caja en cuanto llegue. No se dice desde cuándo cuentan las 48 horas, y la atención (cláusula 8) es de lunes a viernes. Si te llega cerca del fin de semana, avisa enseguida por escrito y guarda una foto.\n\n**Antes de firmar, pide que te respondan por escrito:**\n- ¿Cómo pauso o doy de baja, y recibo una confirmación?\n- ¿Qué día llega la caja y cuándo se cobra?\n- ¿Pueden subir el precio? ¿Con cuánto aviso? El texto no lo dice.\n- ¿Cuáles son los canales de la \"portada\"? No aparece en lo que copiaste.\n\nEn el resto del texto no veo otros cargos ni ataduras, y no aparece permanencia mínima ni penalización por darte de baja. La cláusula 9 mantiene tu derecho a acudir a consumo o a los tribunales de tu domicilio."
+}

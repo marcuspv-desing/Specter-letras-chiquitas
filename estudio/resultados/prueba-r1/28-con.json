@@ -1,0 +1,14 @@
+{
+ "id": "28",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.024804,
+ "tokens_salida": 998,
+ "fin": "end_turn",
+ "respuesta": "**En el texto que pegaste no encontré nada de lo que suele costar dinero de más o atarte.** Pagas $42.000 al llegar, con limpieza, luz, agua y gas incluidos y sin otros importes; no hay depósito ni renovación, y puedes cancelar sin costo hasta el mismo día de la llegada. Por eso no hay frases que destacar como riesgo; el alquiler va del 5 al 19 de enero y termina ese día a las 11:00.\n\nAntes de firmar, conviene aclarar esto:\n\n- **Falta el reglamento:** el contrato dice que está en la recepción, pero no viene en el texto. Pide una copia y pregunta si incluye multas o cargos.\n- **Falta el inventario:** léelo antes de firmarlo y comprueba que coincida con lo que hay en la casa.\n- **Salida anticipada:** no encontré qué pasa si, ya instalado, te vas antes del 19. Pregunta si en ese caso te devuelven algo.\n\n**No lo encontré en el texto:** permanencia aparte de las fechas del alquiler, penalización por salir, plazo y forma de aviso para cancelar, aumentos de precio, recargos por atraso o por daños, ni cambios que la otra parte pueda hacer sin tu acuerdo.\n\nEsto no es asesoría legal."
+}

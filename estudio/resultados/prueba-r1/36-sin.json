@@ -1,0 +1,14 @@
+{
+ "id": "36",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.025184000000000005,
+ "tokens_salida": 1680,
+ "fin": "end_turn",
+ "respuesta": "Lo más delicado es la **cláusula 6**: irse antes de un año puede salirle caro. Van de mayor a menor importancia.\n\n**1. Permanencia mínima y devolución de reembolsos (cláusula 6)**\n\n> «La persona asegurada mantendrá el seguro al menos doce meses.»\n\n> «Si lo deja antes, devolverá los reembolsos recibidos.»\n\nQueda atado un año. Si, por ejemplo, le reembolsan ₡300.000 por una cirugía y cancela en el mes 10, tendría que devolver los ₡300.000. La cláusula no hace excepciones, ni siquiera si el animal muere o si sube la prima.\n\n**2. La prima se duplica (cláusula 2)**\n\n> «La prima es de ₡9.500 al mes.»\n\n> «Al cumplir el animal ocho años, la prima se duplica.»\n\nPasa de ₡9.500 a ₡19.000 al mes (de ₡114.000 a ₡228.000 al año). Si su mascota cumple ocho durante los primeros doce meses, irse por la subida podría obligarle a devolver los reembolsos.\n\n**3. No le devuelven todo (cláusula 3)**\n\n> «La aseguradora reembolsa el 80 % de cada factura.»\n\n> «Por cada solicitud de reembolso se descuentan ₡2.000 de trámite.»\n\nEn una factura de ₡10.000, entiendo que recibiría ₡6.000: ₡8.000 menos ₡2.000. En facturas pequeñas, el trámite pesa mucho.\n\n**4. Tope y límites de la cobertura (cláusula 1)**\n\n> «Consultas de urgencia, cirugías y medicamentos del animal descrito en la portada, hasta ₡900.000 al año.»\n\nLo que pase de ₡900.000 al año lo paga usted. Las consultas que no sean de urgencia y las vacunas no aparecen en la lista. Revise que la portada describa bien a su animal.\n\n**Qué pedir antes de firmar**\n- **Cláusula 6:** que se elimine la devolución de reembolsos, o al menos que no se aplique si el animal muere o si cambia la prima.\n- **Exclusiones:** pregunte por enfermedades previas, periodos de espera y razas o edades excluidas. El texto que me pasó no los menciona; confirme que no haya otro documento con esas condiciones.\n- **Después del año:** pregunte si se renueva solo, cómo se cancela y si la prima puede subir por otros motivos.\n- **Nombres:** las cláusulas 1 a 6 hablan de «aseguradora» y «persona asegurada», y las 7 a 10 de «Empresa» y «Cliente», sin decir que sean los mismos. Pida que lo aclaren.\n\nEn las cláusulas 4, 5 y 7 a 10 no veo cobros ni ataduras para usted. En la 5, el plazo de veinte días empieza cuando reciben los «documentos completos», así que conviene preguntar cuáles son."
+}

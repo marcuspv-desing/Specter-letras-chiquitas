@@ -1,0 +1,14 @@
+{
+ "id": "02",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.024238000000000003,
+ "tokens_salida": 1459,
+ "fin": "end_turn",
+ "respuesta": "Hay tres cosas importantes (precio, permanencia y cambios de condiciones) y una cuarta a vigilar (el router).\n\n**1. El precio sube a partir del séptimo mes (cláusula TERCERA)**\n\n> «El importe indicado es promocional durante los seis primeros meses; a partir del séptimo se aplicará la tarifa general, de 49,90 € al mes.»\n\nSon 15 € más al mes. En los 18 meses de permanencia pagarías **808,20 €** (6 × 34,90 € + 12 × 49,90 €), si no cambian los precios.\n\n**2. Te atas 18 meses (cláusula SEXTA)**\n\n> «El Cliente se compromete a mantener el servicio durante 18 meses a cambio de la instalación bonificada.»\n\n> «La baja anterior a esa fecha supondrá el abono de hasta 180 €, en proporción al tiempo que reste.»\n\nSi te vas antes, pagas una penalización, menor cuanto menos tiempo falte. Si el reparto es lineal, al irte a los 9 meses serían unos 90 €.\n\n**3. Pueden cambiar el precio y el servicio (cláusula OCTAVA)**\n\n> «La Empresa podrá modificar las características y precios del servicio cuando concurran motivos técnicos, operativos o de mercado, y lo publicará en su página web.»\n\n**Es la que más me preocupa.** Los motivos son muy amplios, solo dice que lo publicarán en su web y no te reconoce el derecho a irte sin penalización si no aceptas el cambio.\n\n**4. El router (cláusula CUARTA)**\n\n> «Si no se devuelve en los quince días siguientes a la baja, se facturarán 95 € en concepto de equipo no restituido.»\n\nAl darte de baja, devuélvelo a tiempo y guarda el justificante.\n\n**Qué pediría antes de firmar**\n- Que eliminen la cláusula OCTAVA, o que te avisen por escrito con al menos un mes y puedas irte sin pagar nada.\n- Que te confirmen por escrito si la tarifa de 49,90 € incluye impuestos.\n- Que expliquen cómo se calcula la penalización y cuánto vale la instalación bonificada.\n- Cómo y dónde se devuelve el router.\n- Qué pasa si no instalan en los quince días (cláusula SEGUNDA), porque no dice nada.\n\nEl contrato se rige por las leyes del lugar donde vives (cláusula DECIMOPRIMERA), que pueden protegerte más que este texto. Por ejemplo, en España y en la UE normalmente puedes rechazar un cambio de condiciones y darte de baja sin coste, con ciertas excepciones. Si me dices en qué país vives, te concreto más; la autoridad de consumo también puede orientarte."
+}

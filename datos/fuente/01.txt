@@ -1,0 +1,17 @@
+=== 01 | gimnasio | México | ajuste | num | 
+CONTRATO DE MEMBRESÍA. Gimnasio Quimera Azul (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+La membresía da acceso a la sala de pesas, a las clases grupales y a los vestidores, de lunes a domingo, en el horario publicado en recepción.
+## precio Cuota
+[[ok|La cuota mensual es de $649 pesos, que se paga por adelantado dentro de los primeros cinco días de cada mes.]] [[cobro|El pago posterior al día cinco genera un recargo de $90 pesos.]]
+## duracion Duración
+[[perm|El contrato tiene un plazo forzoso de doce meses contados desde la firma.]] [[ren|Concluido el plazo, se prorrogará por otro periodo igual y en las mismas condiciones]], [[avi|salvo que el Cliente entregue en recepción una carta de baja con al menos 30 días de anticipación al vencimiento.]]
+@seguridad
+@convivencia
+## baja Terminación anticipada
+[[pen|Si el Cliente termina el contrato antes del plazo, pagará el 50 % de las cuotas que falten por vencer.]]
+@datos
+@quejas
+@ley
+@copias

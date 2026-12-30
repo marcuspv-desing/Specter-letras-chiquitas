@@ -1,0 +1,16 @@
+=== 27 | renta | Perú | prueba | art | confusa
+CONTRATO DE ALQUILER DE DEPARTAMENTO. [NOMBRE DE LA PARTE ARRENDADORA] y [NOMBRE DE LA PARTE ARRENDATARIA].
+@inmueble
+## merced Merced conductiva
+[[ok|La merced conductiva es de S/ 1,600 mensuales.]] [[cobro|La mora se produce de pleno derecho y devenga, por cada día, una penalidad equivalente al uno por ciento de la merced conductiva.]]
+## garantia Garantía
+[[dep|La parte arrendataria constituye garantía por S/ 3,200. Su restitución queda supeditada a la conformidad de la parte arrendadora respecto del estado del bien, sin que se devenguen intereses.]]
+@reparaciones
+## plazo Plazo
+[[ok|El plazo es de un año.]] [[perm|Dicho plazo se estipula en beneficio exclusivo de la parte arrendadora, por lo que su abreviación por la parte arrendataria carecerá de efecto liberatorio respecto de las mensualidades pendientes.]]
+## mejoras Mejoras
+[[cobro|Las mejoras de cualquier clase quedarán en favor del inmueble sin obligación de reembolso.]]
+@avisos
+@mayor
+@integridad
+@ley

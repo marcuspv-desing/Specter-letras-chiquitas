@@ -1,0 +1,14 @@
+{
+ "id": "21",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.02055,
+ "tokens_salida": 1197,
+ "fin": "end_turn",
+ "respuesta": "**No encontré multas, permanencia, cargos ocultos ni renovaciones que te aten.** En el texto que me pasaste, lo único que te obliga a pagar es el servicio.\n\n**Lo que te cuesta dinero**\n\n**1. La mensualidad (cláusula 3, Tarifa).** Son 79.900 al mes, impuestos incluidos.\n\n> «La tarifa es de $79.900 mensuales, con impuestos.»\n\n**2. Los días usados si cancelas (cláusula 4, Duración).** Puedes irte cualquier día y solo pagas hasta ahí.\n\n> «El Cliente puede terminarlo cualquier día y paga solo los días usados.»\n\n**Lo que conviene aclarar antes de firmar**\n\n**3. Fallas por causas de fuerza mayor (cláusula 7, Caso fortuito).** Si algo inevitable impide dar el servicio, las obligaciones se pausan. Entiendo que tampoco deberías pagar por ese tiempo, pero no lo dice expresamente. Pregunta si te lo descuentan.\n\n> «las obligaciones afectadas quedan en pausa mientras dure ese hecho.»\n\n**4. Anexos (cláusula 11, Entrega de copia).** El contrato menciona anexos que no están en lo que me pasaste. Pide leerlos **antes** de firmar, porque podrían traer cobros o condiciones que no puedo revisar.\n\n> «El Cliente recibe una copia completa del contrato y de sus anexos al firmar»\n\n**Lo que no aparece en el texto**\n\nPide que te respondan esto por escrito:\n- ¿Hay que devolver el equipo al cancelar? ¿Cuánto cobran si se daña o se pierde?\n- ¿Qué pasa si pagas tarde (intereses, suspensión)?\n- ¿Cómo y dónde se pide la cancelación?\n- ¿Los 150 megas están garantizados o son \"hasta\" 150?\n\n**A tu favor:** no hay cargos por instalación, reconexión ni factura (cláusula 3), el precio no sube durante 24 meses y después cualquier cambio necesita que lo aceptes (cláusula 5), y las averías de la red o de su equipo se reparan gratis (cláusula 6).\n\nCon lo que se ve aquí, es un contrato favorable para ti. Antes de firmar, revisa los anexos y la portada, y comprueba que tu nombre quede puesto y que lo que te ofrecieron de palabra coincida con el papel."
+}

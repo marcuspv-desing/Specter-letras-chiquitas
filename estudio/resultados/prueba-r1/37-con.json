@@ -1,0 +1,14 @@
+{
+ "id": "37",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "217bcce0d946",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.0248345,
+ "tokens_salida": 1669,
+ "fin": "end_turn",
+ "respuesta": "Lo más importante: **la suscripción sigue cobrándose cada semana hasta que la pauses o la des de baja**, y después de las dos primeras cajas pierdes el descuento del 50 %.\n\n### Renovación automática\n> «La suscripción es semanal y continua: si el Cliente no la pausa, la caja se prepara y se cobra.» (cláusula 4, Pedido semanal)\n\n**Qué significa:** no tienes que pedir cada caja; si no haces nada, te la cobran. Con el precio normal y el envío, cuatro semanas serían 187,96 €.\n**Pregunta:** ¿Pausar detiene una sola semana o todas hasta que yo reactive?\n\n### Fin del descuento\n> «El descuento del 50 % se aplica solo a las dos primeras cajas.» (cláusula 3, Precio)\n\n**Qué significa:** la caja cuesta 42 €. Las dos primeras saldrían a 21 € y desde la tercera pagas los 42 € completos.\n**Pregunta:** ¿En qué fecha se cobraría la primera caja a precio completo?\n\n### Envío aparte\n> «El envío, de 4,99 €, no está incluido en ese importe.» (cláusula 3, Precio)\n\n**Qué significa:** si el envío se cobra por caja y sin descuento, pagarías 25,99 € en cada una de las dos primeras y 46,99 € desde la tercera.\n**Pregunta:** ¿El envío se cobra en cada caja? ¿El descuento le afecta?\n\n### Plazo para pausar o darte de baja\n> «La pausa o la baja debe hacerse antes de las 23:59 del miércoles anterior a la entrega.» (cláusula 4, Pedido semanal)\n\n**Qué significa:** si avisas tarde, cuenta con que la caja de esa entrega se te cobrará. Esta cláusula no dice por qué medio se hace la pausa o la baja.\n**Pregunta:** ¿Cómo me doy de baja, qué día me entregan y cómo queda constancia de mi aviso?\n\n### Otros: plazo para reclamar productos en mal estado\n> «La Empresa repone o devuelve el importe de los productos en mal estado que se comuniquen en 48 horas.» (cláusula 6, Devoluciones)\n\n**Qué significa:** conviene revisar la caja al recibirla. La frase asegura la reposición o devolución si avisas en 48 horas, pero no dice desde cuándo se cuentan.\n**Pregunta:** ¿Las 48 horas empiezan al entregarse la caja o al descubrir el problema?\n\n**Falta una parte:** la cláusula 8 remite a unos canales «indicados en la portada», y la portada no está en lo que me enviaste. Pídela antes de firmar.\n\n**No lo encontré en el texto:** permanencia o plazo mínimo, penalización por salir, depósito y cambios unilaterales de precio o servicio.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo de tu país."
+}

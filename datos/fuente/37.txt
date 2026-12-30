@@ -1,0 +1,15 @@
+=== 37 | suscripción | España | prueba | num | 
+CONDICIONES DEL SERVICIO DE COMIDA A DOMICILIO. Cajas Alcaraván (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+Cada semana el Cliente recibe una caja con ingredientes y recetas para tres cenas de dos personas.
+## precio Precio
+[[ok|Cada caja cuesta 42 €.]] [[cobro|El envío, de 4,99 €, no está incluido en ese importe.]] [[aum|El descuento del 50 % se aplica solo a las dos primeras cajas.]]
+## pedido Pedido semanal
+[[ren|La suscripción es semanal y continua: si el Cliente no la pausa, la caja se prepara y se cobra.]] [[avi|La pausa o la baja debe hacerse antes de las 23:59 del miércoles anterior a la entrega.]]
+@mayor
+## devoluciones Devoluciones
+[[ok|La Empresa repone o devuelve el importe de los productos en mal estado que se comuniquen en 48 horas.]]
+@datos
+@quejas
+@ley

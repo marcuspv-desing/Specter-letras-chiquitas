@@ -1,0 +1,14 @@
+{
+ "id": "18",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.020944000000000004,
+ "tokens_salida": 1172,
+ "fin": "end_turn",
+ "respuesta": "Lo que te puede costar dinero o atarte está sobre todo en las cláusulas TERCERA, CUARTA y SEXTA.\n\n**1. El precio (cláusula TERCERA)**\n\n> «El paquete cuesta Q 3,600, en dos pagos iguales.»\n\nSon dos pagos de Q 1,800, unos Q 150 por sesión. No dice cuándo vence el segundo ni qué pasa si te atrasas. El contrato tampoco prevé que puedas salirte y dejar de pagarlo, así que asume que te comprometes a los Q 3,600.\n\n**2. Cancelar tarde te cuesta la sesión (cláusula CUARTA)**\n\n> «La sesión que se cancele con menos de 12 horas de anticipación se descuenta del paquete como si se hubiera tomado.»\n\nNo hace excepción por enfermedad o emergencia. Cada sesión perdida así son unos Q 150. Tampoco dice qué pasa si quien cancela es la Empresa o el entrenador.\n\n**3. Las sesiones vencen (cláusula CUARTA)**\n\n> «Las sesiones no usadas en 90 días se pierden sin derecho a devolución.»\n\nPara usar las 24 necesitas ir **unas 2 veces por semana, casi sin fallar**. No dice desde cuándo cuentan los 90 días ni si se detienen por enfermedad, viaje o fuerza mayor. Para mí, es el mayor riesgo.\n\n**4. Te pueden cambiar de entrenador o de sede (cláusula SEXTA)**\n\n> «La Empresa puede sustituir al entrenador o trasladar las sesiones a otra sede cuando lo estime conveniente.»\n\nNo exige avisarte ni pedir tu permiso, y no te da devolución si la nueva sede te queda lejos o el nuevo entrenador o su horario no te sirven.\n\n**Qué pedir por escrito antes de firmar**\n\n- Que los 90 días empiecen en la primera sesión y se pausen por enfermedad comprobada o fuerza mayor.\n- Que no se descuente la sesión si cancelas tarde por una emergencia.\n- Que si cancela la Empresa, la sesión se reponga y el plazo se extienda.\n- Que si cambian de entrenador o sede y no te conviene, puedas cancelar y recibir el dinero de las sesiones no usadas.\n- La fecha del segundo pago y cómo puedes cancelar el contrato.\n\nEl resto de las cláusulas no me parece que añada cobros ni ataduras importantes para ti. La ley de tu país puede darte protecciones que el texto no menciona; si tienes dudas, pregunta a la autoridad de consumo (en Guatemala, la DIACO) antes de firmar."
+}

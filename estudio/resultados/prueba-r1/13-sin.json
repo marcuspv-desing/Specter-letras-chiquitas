@@ -1,0 +1,14 @@
+{
+ "id": "13",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.025276000000000003,
+ "tokens_salida": 1628,
+ "fin": "end_turn",
+ "respuesta": "Hay tres cláusulas que te cuestan dinero o te atan: la tercera, la quinta y la séptima.\n\n**1. Cuota mensual** (cláusula TERCERA)\n> «La mensualidad es de 39 €, con cargo en cuenta el día 3.»\n\nSon 468 € al año solo en mensualidades. Ten saldo en la cuenta cada día 3.\n\n**2. Cuota extra en enero** (cláusula TERCERA)\n> «Cada mes de enero se cobra una cuota de mantenimiento de 25 €.»\n\nSe suma a la mensualidad. Si tu abono empieza ahora y sigue activo en enero, cuenta con ese cargo.\n\n**3. Recibos devueltos** (cláusula TERCERA)\n> «Los recibos devueltos por el banco llevan un gasto de gestión de 6 €.»\n\n**4. Permanencia mínima** (cláusula QUINTA)\n> «El Cliente acepta una duración mínima de seis meses.»\n\nTe comprometes al menos a 234 € (6 × 39 €), o **259 €** si en esos meses cae un enero.\n\n**5. Renovación automática** (cláusula QUINTA)\n> «Pasado ese tiempo, el abono continúa por semestres sucesivos si no se pide la baja por escrito antes del día 15 del último mes.»\n\n**Es lo que más vigilaría.** Si te olvidas, quedas atado otros seis meses (otros 234 €, más la cuota de enero si toca). Pide la baja por escrito como tarde el día 14 del último mes y guarda el comprobante.\n\n**6. Darte de baja no detiene los pagos** (cláusula SÉPTIMA)\n> «La baja durante un semestre en curso no libera del pago de las mensualidades que resten de ese semestre.»\n\nAunque dejes de ir, pagas hasta terminar el semestre. El texto no hace excepciones por lesión, enfermedad o mudanza.\n\n**Antes de firmar, pregunta:**\n- **¿Hay matrícula?** La cláusula tercera se titula «Precio y matrícula», pero no indica ningún importe de matrícula.\n- **¿Cómo pido la baja?** Se exige por escrito, pero la quinta no dice adónde enviarla. La novena menciona «los canales indicados en la portada», que no está en el texto que me pasaste.\n- **¿Se puede cambiar algo?** Puedes pedir que quiten la renovación automática o que permitan la baja sin pagar el resto del semestre por causas justificadas. Que lo pongan por escrito.\n\nEn el resto no veo cargos ni compromisos de permanencia adicionales. Esto es una lectura del texto, no una revisión legal: si alguna condición te preocupa, la oficina de consumo de tu localidad puede decirte si es válida donde vives."
+}

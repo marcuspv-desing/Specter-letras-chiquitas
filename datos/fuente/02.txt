@@ -1,0 +1,18 @@
+=== 02 | internet | España | ajuste | ord | 
+CONTRATO DE FIBRA Y TELÉFONO. Telefibra Brumalta (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio contratado
+Acceso a internet por fibra de 600 Mb simétricos y línea fija con llamadas nacionales incluidas. La instalación se realiza en un plazo máximo de quince días.
+## precio Precio
+[[ok|El precio es de 34,90 € al mes, impuestos incluidos, con cobro domiciliado el día 1.]] [[aum|El importe indicado es promocional durante los seis primeros meses; a partir del séptimo se aplicará la tarifa general, de 49,90 € al mes.]]
+## equipo Equipo
+El router es propiedad de la Empresa y se entrega configurado. [[cobro|Si no se devuelve en los quince días siguientes a la baja, se facturarán 95 € en concepto de equipo no restituido.]]
+@soporte
+## compromiso Compromiso de permanencia
+[[perm|El Cliente se compromete a mantener el servicio durante 18 meses a cambio de la instalación bonificada.]] [[pen|La baja anterior a esa fecha supondrá el abono de hasta 180 €, en proporción al tiempo que reste.]]
+@mayor
+## condiciones Actualización de condiciones
+[[cam|La Empresa podrá modificar las características y precios del servicio cuando concurran motivos técnicos, operativos o de mercado, y lo publicará en su página web.]]
+@datos
+@avisos
+@ley

@@ -1,0 +1,21 @@
+=== 09 | seguro | España | ajuste | art | confusa
+SEGURO DE DISPOSITIVO MÓVIL. Aseguradora Faro Hendido (la aseguradora) y [NOMBRE DE LA PERSONA ASEGURADA].
+## cobertura Objeto del seguro
+[[ok|Cubre la rotura accidental de pantalla y los daños por líquidos del teléfono descrito en la portada, con un máximo de dos reparaciones al año.]]
+## prima Prima
+[[ok|La prima es de 8,99 € al mes.]]
+@siniestro
+## franquicia Franquicia
+[[ok|En cada reparación la persona asegurada abona 49 €.]]
+## exclusiones Exclusiones
+[[ok|No se cubren la pérdida, el hurto sin violencia ni los daños estéticos.]]
+@pagoseg
+## duracion Duración del contrato
+[[ok|El contrato tiene una duración anual.]] [[ren|Se entenderá tácitamente reconducido por anualidades sucesivas]] [[avi|en ausencia de oposición comunicada con un mes de anticipación a la conclusión del periodo en curso.]]
+## fraccion Fraccionamiento
+[[pen|El pago mensual es una mera facilidad: la prima anual es indivisible, por lo que la baja a mitad de periodo hace exigibles las mensualidades pendientes hasta su término.]]
+@datos
+## revision Revisión
+[[aum|La aseguradora podrá adecuar la prima en cada anualidad conforme a sus bases técnicas.]]
+@quejas
+@ley

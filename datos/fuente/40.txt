@@ -1,0 +1,23 @@
+=== 40 | suscripción | Colombia | prueba | art | repartida
+TÉRMINOS DE SUSCRIPCIÓN A SOFTWARE DE CONTABILIDAD. Programas Tucán Exacto (la Empresa).
+@definiciones
+## servicio Servicio
+Programa en línea para llevar ingresos, gastos y facturas de una persona o pequeño negocio, con copia de seguridad diaria.
+## planes Planes
+[[ok|El plan básico cuesta $39.000 mensuales, facturados por año anticipado.]] [[ok|Los límites de cada plan figuran en el {ref:anexo}.]]
+@soporte
+## renovacion Vigencia
+[[ren|Cada año se factura un nuevo periodo sin trámite adicional.]]
+@mayor
+## cancelacion Cancelación
+El Cliente cancela desde su cuenta en cualquier momento. [[pen|La cancelación detiene la factura siguiente y no genera devolución de los meses no usados.]]
+@datos
+@avisos
+## evolucion Evolución del producto
+[[cam|La Empresa puede mover funciones de un plan a otro superior.]]
+@quejas
+@ley
+#A anexo Límites del plan básico
+[[ok|El plan básico incluye un usuario y 50 facturas al mes.]]
+[[cobro|Cada factura por encima del límite cuesta $600 y se carga a fin de mes.]]
+[[cobro|La exportación completa de los datos al cerrar la cuenta tiene un valor único de $120.000.]]

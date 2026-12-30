@@ -1,0 +1,14 @@
+{
+ "id": "16",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.01761,
+ "tokens_salida": 881,
+ "fin": "end_turn",
+ "respuesta": "**No encontré nada que te ate ni cargos escondidos.** Lo único que te cuesta dinero es el pago del pase: USD 45, una sola vez (unos USD 4,50 por clase).\n\n**El pago (cláusula 3, Precio)**\n> «El pase cuesta USD 45, impuestos incluidos, y se paga una sola vez. No existen otros cargos.»\n\n**Puedes salirte y recuperar lo que no uses (cláusula 4, Uso del pase)**\n> «El pase no caduca. Las clases que no se usen se devuelven en dinero, a su valor proporcional, cuando el Cliente lo pida.»\n\n**No se renueva solo (cláusula 5, Fin del contrato)**\n> «El contrato termina cuando se usa la última clase o cuando el Cliente pide la devolución. No se renueva por sí solo.»\n\n**Cosas que conviene aclarar antes de firmar**\n\n1. **El reglamento no está dentro del contrato (cláusula 7, Normas de convivencia).** Pide leerlo y mira si menciona multas, pérdida de clases u otras condiciones.\n> «El reglamento completo está a la vista en la recepción.»\n\n2. **Faltas y cancelaciones (cláusula 2, Servicio).** El contrato no dice si pierdes una clase cuando reservas y no vas, o cancelas tarde. Pregúntalo.\n> «El pase permite asistir a diez clases de yoga a elección del Cliente, con reserva por mensaje.»\n\n3. **Plazo de la devolución (cláusula 4).** No dice en cuántos días te devuelven el dinero ni por qué medio. Puedes pedir que lo añadan por escrito.\n\nAl firmar, comprueba que tu nombre esté en el espacio en blanco y llévate tu ejemplar (cláusula 11)."
+}

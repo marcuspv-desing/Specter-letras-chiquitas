@@ -1,0 +1,14 @@
+{
+ "id": "05",
+ "brazo": "con",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": "b6bec2ee19ae",
+ "fecha": "2026-12-30",
+ "costo_usd": 0.018165300000000002,
+ "tokens_salida": 953,
+ "fin": "end_turn",
+ "respuesta": "**No encontré en este texto nada que te ate ni cobros aparte del precio mensual**, así que no hay frases que señalarte como riesgo. El plan dura un mes, solo sigue si pagas expresamente otro, y puedes retirarte sin aviso ni multa, con devolución de la parte no usada del mes (cláusulas 4 y 5).\n\nAntes de firmar, conviene aclarar:\n\n- **Anexos y portada:** la cláusula 11 menciona anexos y la 9 una portada, que no están en lo que me pasaste. Pídelos y revísalos, porque no puedo saber qué dicen.\n- **Precio de los meses siguientes (cláusulas 3 y 4):** el precio se mantiene mientras el plan esté vigente, pero el plan dura un mes. Puede entenderse que no cambia mientras sigas pagando mes tras mes, o que un nuevo mes puede tener otro precio. Pregunta: ¿si pago el mes siguiente, me cuesta lo mismo?\n- **Devolución (cláusula 5):** no dice cómo se calcula la parte no usada. Pregunta: ¿se calcula por días o por clases, y por qué medio me devuelven el dinero?\n\n**No lo encontré en el texto:** renovación automática, permanencia, penalización por salir, plazo de aviso obligatorio, recargos u otros cobros extra, depósito ni cambios unilaterales de las condiciones.\n\nEsto no es asesoría legal; si tienes dudas, consulta a un abogado o a la autoridad de consumo de tu país."
+}

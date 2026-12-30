@@ -1,0 +1,14 @@
+{
+ "id": "17",
+ "brazo": "sin",
+ "modelo": [
+  "claude-sonnet-5-6"
+ ],
+ "esfuerzo": "medium",
+ "skill": null,
+ "fecha": "2026-12-30",
+ "costo_usd": 0.026324,
+ "tokens_salida": 1728,
+ "fin": "end_turn",
+ "respuesta": "Lo más delicado son las cláusulas **5, 10 y 12**: juntas pueden dejarte pagando otro año sin querer.\n\n## Lo más importante\n\n**Se renueva solo por un año más (cláusula 5)**\n> «La vigencia es de un año y se extiende por periodos iguales, conforme a la cláusula de \"Comunicaciones de baja\".»\n\nSi no avisas como pide el contrato, quedas atado otro año completo.\n\n**Solo puedes darte de baja en persona y en ciertas fechas (cláusula 10)**\n> «Las comunicaciones de baja se presentan en persona, con documento de identidad. Solo surtirán efecto las recibidas entre 60 y 30 días antes del aniversario del contrato.»\n\nAvisar antes o después no sirve, y tampoco por teléfono o correo. Por ejemplo, si firmas el 1 de enero de 2027, tendrías que ir aproximadamente entre el 2 de noviembre y el 2 de diciembre de 2027.\n\n**Cancelar la tarjeta no te libra de pagar (cláusula 12)**\n> «El socio que cancele su tarjeta sin seguir el trámite de baja deberá la anualidad completa.»\n\nPodrían cobrarte el año entero. La frase no aclara qué pasa si cambias de tarjeta por pérdida, robo o vencimiento.\n\n## Lo que pagas\n\n**Cuota (cláusula 3)**\n> «La cuota es de RD$ 1,850 mensuales, por cargo a tarjeta.»\n\nSon **RD$ 22,200 al año**.\n\n**Casillero fijo, si lo quieres (cláusula 7)**\n> «El casillero fijo se alquila aparte, a RD$ 300 mensuales.»\n\nSon RD$ 3,600 más al año (RD$ 25,800 en total con la cuota).\n\n**Estacionamiento (cláusula 2)**\n> «Hay estacionamiento sin costo durante la primera hora.»\n\nProbablemente se cobra después de la primera hora, pero no dice cuánto.\n\n## Lo que falta\nNo encontré ninguna cláusula que te permita salir antes del año, ni siquiera por mudanza o enfermedad. Tampoco dice si la cuota puede subir al renovarse.\n\n## Qué pedir antes de firmar (por escrito)\n1. Que no se renueve solo, o que después del primer año sea mes a mes.\n2. Poder darte de baja en cualquier momento, también por correo, con comprobante.\n3. Quitar la frase sobre la anualidad completa.\n4. Poder salir sin penalidad por mudanza o motivos médicos.\n5. La tarifa del estacionamiento y si la cuota puede cambiar.\n\nSi no aceptan los puntos 1 a 3, yo no firmaría sin asesorarme. Si firmas, anota las fechas de baja en tu calendario y guarda un acuse sellado cuando la presentes.\n\nPor los \"RD$\" supongo que estás en República Dominicana. Allí puedes consultar a **Pro Consumidor** (Ley 358-05); algunas de estas condiciones podrían considerarse abusivas, pero no lo des por hecho. La cláusula 13 mantiene tu derecho de acudir a esa autoridad o a los tribunales."
+}

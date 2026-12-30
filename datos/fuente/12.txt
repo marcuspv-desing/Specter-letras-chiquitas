@@ -1,0 +1,19 @@
+=== 12 | gimnasio | Argentina | ajuste | num | repartida
+REGLAMENTO Y CONTRATO DE SOCIO. Club Ñandú Eléctrico (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## acceso Acceso
+El Cliente puede usar la pileta, el gimnasio y las canchas según la disponibilidad que muestra la aplicación.
+## cuota Cuota social
+[[ok|La cuota es de $32.000 mensuales con débito automático.]] [[ok|La cuota puede variar en los términos de la cláusula de {ref:gestion}.]]
+@seguridad
+@convivencia
+## baja Baja
+La baja se pide en la aplicación, dentro de la sección "Mi cuenta". [[avi|Tendrá efecto a partir del segundo mes posterior al del pedido, y las cuotas intermedias se debitarán con normalidad.]]
+@datos
+@quejas
+## invitados Invitados
+[[cobro|Cada invitado abona un pase diario de $6.000, que se carga a la cuenta del socio.]]
+@mayor
+## gestion Gestión del club
+La comisión directiva publica cada año el calendario de actividades. [[aum|La misma comisión fija el valor de la cuota y puede actualizarlo cada mes.]] [[cam|También puede suprimir actividades o cambiar horarios sin que ello dé lugar a reintegros.]]
+@ley

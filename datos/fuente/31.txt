@@ -1,0 +1,18 @@
+=== 31 | renta | Bolivia | prueba | art | 
+CONTRATO DE ALQUILER DE HABITACIÓN AMOBLADA. [NOMBRE DE LA PARTE ARRENDADORA] y [NOMBRE DE LA PARTE ARRENDATARIA].
+@inmueble
+## precio Precio
+[[ok|El alquiler es de Bs 1.100 al mes, por adelantado.]]
+## servicios Servicios
+El agua está incluida. [[cobro|La electricidad se paga según medidor y el internet compartido cuesta Bs 60 al mes.]]
+## muebles Muebles
+Los muebles constan en el inventario. [[dep|Se deja una garantía de Bs 1.100, que se devuelve el día de la salida si el inventario está completo.]]
+@reparaciones
+@convivencia
+## cambios Cambios
+[[cam|La parte arrendadora podrá asignar a la parte arrendataria otra habitación de la misma casa con un aviso de tres días.]]
+## fin Fin del contrato
+[[ok|El contrato es mensual.]] [[avi|Cualquiera de las partes puede terminarlo con un aviso de 15 días.]]
+@avisos
+@integridad
+@ley

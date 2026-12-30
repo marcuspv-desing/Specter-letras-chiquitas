@@ -1,0 +1,18 @@
+=== 19 | internet | México | prueba | num | 
+CONTRATO DE SERVICIO DE INTERNET. Conexiones Axolote Boreal (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## servicio Servicio
+Internet residencial de 200 megas con módem inalámbrico. La instalación se agenda en los siete días siguientes a la firma.
+## tarifa Tarifa
+[[ok|La tarifa es de $489 pesos al mes con pago el día 10.]] [[cobro|El pago tardío genera un cargo de $75 pesos.]] [[cobro|La entrega de factura impresa cuesta $20 pesos por mes.]]
+@soporte
+## plazo Plazo forzoso
+[[perm|El plazo forzoso es de 18 meses.]] [[pen|La cancelación anticipada se penaliza con el 20 % de las mensualidades restantes.]]
+## equipo Equipo
+[[dep|El Cliente deja $500 pesos en garantía por el módem, que se devuelven a los 30 días de entregarlo sin daños.]]
+@mayor
+@datos
+## modificaciones Modificaciones
+[[cam|La Empresa podrá modificar la velocidad y las políticas de uso con un aviso en su sitio web.]]
+@quejas
+@ley

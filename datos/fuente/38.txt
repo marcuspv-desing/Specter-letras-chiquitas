@@ -1,0 +1,16 @@
+=== 38 | suscripción | México | prueba | ord | confusa
+CONTRATO DE INSCRIPCIÓN A ACADEMIA DE IDIOMAS. Academia Lenguas de Obsidiana (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## programa Programa
+[[ok|El programa consta de seis niveles de dos meses, con cuatro horas de clase por semana y material digital.]]
+## colegiatura Colegiatura
+[[ok|La colegiatura es de $1,750 pesos mensuales.]] [[cobro|La certificación de cada nivel, requisito para pasar al siguiente, tiene un costo de $900 pesos.]]
+## inscripcion Alcance de la inscripción
+[[perm|La inscripción se entiende hecha por el programa en su conjunto y no por niveles sueltos.]] [[pen|En consecuencia, la inasistencia o el abandono no relevan al Cliente del pago de las colegiaturas del programa.]]
+@convivencia
+## grupos Grupos
+[[cam|Los horarios, la modalidad y el profesorado son indicativos y podrán ajustarse, incluso de presencial a en línea, según la conformación de los grupos.]]
+@datos
+@mayor
+@quejas
+@ley

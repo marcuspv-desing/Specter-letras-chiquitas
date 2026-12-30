@@ -1,0 +1,17 @@
+=== 13 | gimnasio | España | prueba | ord | 
+CONTRATO DE ABONO DEPORTIVO. Gimnasio Marabunta Serena (la Empresa) y [NOMBRE DEL CLIENTE] (el Cliente).
+@definiciones
+## objeto Objeto
+El abono permite el uso de la sala de musculación y de las clases colectivas con reserva previa, de 7:00 a 23:00.
+## precio Precio y matrícula
+[[ok|La mensualidad es de 39 €, con cargo en cuenta el día 3.]] [[cobro|Cada mes de enero se cobra una cuota de mantenimiento de 25 €.]] [[cobro|Los recibos devueltos por el banco llevan un gasto de gestión de 6 €.]]
+@seguridad
+## duracion Duración
+[[perm|El Cliente acepta una duración mínima de seis meses.]] [[ren|Pasado ese tiempo, el abono continúa por semestres sucesivos]] [[avi|si no se pide la baja por escrito antes del día 15 del último mes.]]
+@convivencia
+## baja Baja anticipada
+[[pen|La baja durante un semestre en curso no libera del pago de las mensualidades que resten de ese semestre.]]
+@datos
+@quejas
+@mayor
+@ley
